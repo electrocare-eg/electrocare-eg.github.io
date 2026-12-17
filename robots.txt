@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://electrocare-eg.github.io/sitemap.xml
