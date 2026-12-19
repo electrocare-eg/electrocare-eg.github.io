@@ -10,7 +10,9 @@ body{margin:0;background:var(--sand);color:var(--ink);font-family:'Cairo',system
 .wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
 header{background:var(--navy);color:var(--cream);padding:28px 0 24px;margin-bottom:22px}
 header .wrap{padding-bottom:0}
-.brand{font-size:26px;font-weight:800;letter-spacing:.5px;margin:0}
+.hd{display:flex;align-items:center;gap:12px}
+.mascot{width:48px;height:48px;border-radius:12px;background:#fffdf8;object-fit:contain;flex:0 0 auto}
+.brand{font-size:26px;font-weight:800;letter-spacing:.5px;margin:0;color:#fffdf8}
 .brand span{color:var(--cyan)}
 .sub{margin:6px 0 0;color:#d5e2ec;font-size:15px}
 .lead{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 22px;font-size:15px;color:#33414d}
@@ -23,8 +25,8 @@ a.go:active{transform:translateY(1px)}
 .note{font-size:13px;color:var(--muted);margin-top:22px}
 @media(max-width:420px){li{flex-direction:column;align-items:stretch;text-align:center}a.go{display:block}}
 </style></head><body>
-<header><div class="wrap"><h1 class="brand">إلكترو<span>كير</span></h1>
-<p class="sub">فورمات صيانة الأجهزة · ٢٣ جهاز</p></div></header>
+<header><div class="wrap hd"><img class="mascot" src="https://electrocare-eg.github.io/mascot.webp" alt="ماسكوت إلكتروكير" width="48" height="48"><div><h1 class="brand">إلكترو<span>كير</span></h1>
+<p class="sub">فورمات صيانة الأجهزة · ٢٣ جهاز</p></div></div></header>
 <div class="wrap">
 <p class="lead">كل جهاز له فورم لوحده. افتح فورم الجهاز اللي العميل طالبه، أو ابعت اللينك على واتساب. الردود بتتجمع كلها في شيت واحد.</p>
 <h2>الثلاجات والمجمدات</h2><ul>
