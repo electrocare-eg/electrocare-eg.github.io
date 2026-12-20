@@ -240,6 +240,10 @@ f.addEventListener('submit',function(e){
   لو الشبكة وقعت، القسم بيختفي برضه — مش بيظهر رسالة خطأ للعميل.
 
   تغيير الألوان: من المتغيرات اللي فوق الـ CSS (--ec-blue / --ec-ink ...).
+
+  ملاحظة أمان: البلوك ده مابيشيلش أي توكن خالص. المنتجات بتتقرا من غير
+  توكن بالعمد، والحجوزات ليها توكن تاني مش موجود في أي صفحة عامة.
+  لو عندك نسخة قديمة من البلوك فيها توكن — استبدلها بالنسخة دي.
   ============================================================================
 -->
 
@@ -322,7 +326,6 @@ f.addEventListener('submit',function(e){
 <script>
 (function () {
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvVUxpAIACrZx-EJHG8XtN8PFAfvLeFW02u99NnBwCNvRh8obVp8-Zm1JNmG9AH2Uw/exec';
-  var TOKEN = 'b8b19ec3b41db8416e8b4519253e1a01';
   var section = document.getElementById('ec-products');
   var grid = document.getElementById('ec-products-grid');
   if (!section || !grid) return;
@@ -345,8 +348,8 @@ f.addEventListener('submit',function(e){
       '<div class="ec-body"><p class="ec-name">' + esc(p.name) + '</p>' + desc + price + '</div></div>';
   }
 
-  var url = ENDPOINT + '?token=' + encodeURIComponent(TOKEN) +
-    '&action=products&_=' + Date.now();
+  // المنتجات عامة بالعمد — مفيش أي توكن في الصفحة، فمفيش أي سر يتسرّب.
+  var url = ENDPOINT + '?action=products&_=' + Date.now();
 
   fetch(url, { method: 'GET', cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })
