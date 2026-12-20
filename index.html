@@ -212,9 +212,7 @@ f.addEventListener('submit',function(e){
  var failed=document.getElementById('bFail');failed.style.display='none';
  function done(j){f.style.display='none';var t=document.getElementById('bThanks');t.style.display='block';
  var bc=document.getElementById('bCodes'),oc=document.getElementById('bOC'),cc=document.getElementById('bCC');
- var o='',c='';
- if(j&&typeof j==='object'){o=(j.order_code==null?'':String(j.order_code)).trim();c=(j.customer_code==null?'':String(j.customer_code)).trim();}
- if(bc&&oc){if(o||c){if(o)oc.textContent=o;if(cc)cc.textContent=c||'—';bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}else{bc.hidden=true;bc.style.display='none';}}
+ if(bc&&oc){if(j&&j.order_code){oc.textContent=j.order_code;if(cc)cc.textContent=j.customer_code||'—';bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='';}else{bc.hidden=true;}}
  t.scrollIntoView({block:'center'})}
  function fail(){sb.disabled=false;sb.textContent='ابعت الطلب';
   var m=['طلب حجز صيانة','الاسم: '+n,'التليفون: '+ph,'القرية/العنوان: '+ad,'الجهاز: '+ap,'المشكلة: '+pr,'الميعاد: '+tm];if(ov){m.splice(6,0,'العرض: '+OFF[ov]+(ov==='two'&&o2?' (الجهاز التاني: '+o2+')':''))}if(loc)m.push('الموقع: '+loc);
@@ -223,7 +221,139 @@ f.addEventListener('submit',function(e){
  var ctl=(typeof AbortController!=='undefined')?new AbortController():null,tmo=ctl?setTimeout(function(){ctl.abort()},30000):null;
  function fin(){if(tmo){clearTimeout(tmo);tmo=null}}
  function respOk(t){var s=String(t==null?'':t).trim();if(!s)return true;if(s.charAt(0)==='<')return false;var l=s.toLowerCase();if(l==='ok'||l==='success'||l==='true')return true;try{var j=JSON.parse(s);if(j&&(j.ok===true||j.success===true||j.result==='ok'||j.result==='success'||j.status==='ok'))return true;if(j&&(j.ok===false||j.success===false||j.error))return false}catch(err){}return false}
- fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec),signal:ctl?ctl.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':t);if(!respOk(raw))throw new Error('unconfirmed');var j={};try{j=JSON.parse(raw)||{}}catch(x){j={}}if(!j||typeof j!=='object')j={};if(!j.order_code){var m1=raw.match(/EC-\d{4}-\d{4}/);if(m1)j.order_code=m1[0];}if(!j.customer_code){var m2=raw.match(/\bC-\d{4}\b/);if(m2)j.customer_code=m2[0];}try{window.__ecLastRaw=raw;window.__ecLastParsed=j;console.log('[EC] raw:',raw);console.log('[EC] parsed:',j);}catch(e){}fin();try{done(j)}catch(e){console.error('[EC] display failed:',e);}}).catch(function(e){try{console.warn('[EC] submit failed:',e);}catch(x){}fin();fail()});
+ fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec),signal:ctl?ctl.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){if(!respOk(t))throw new Error('unconfirmed');var j={};try{j=JSON.parse(t)||{}}catch(x){}fin();done(j)}).catch(function(){fin();fail()});
 });
 ['name','phone','addr','app','prob'].forEach(function(k){f.elements[k].addEventListener('input',function(){f.elements[k].classList.remove('ec-bad')});f.elements[k].addEventListener('change',function(){f.elements[k].classList.remove('ec-bad')})});
-})();</script></body></html>
+})();</script><!--
+  ============================================================================
+  إلكتروكير — قسم المنتجات (بلوك واحد جاهز للّصق)
+  ============================================================================
+  الملف اللي بيتحط فيه:  index.html  (في ريبو الموقع electrocare-eg.github.io)
+  المكان بالظبط:         قبل قفل </body> مباشرة، في آخر الصفحة.
+                          لو عندك <script> بتاع الفورم في الآخر، حط البلوك ده
+                          بعده — مش قبله.
+
+  مفيش أي تعديل مطلوب على أي ملف تاني، ومفيش أي مكتبة خارجية.
+  لو مفيش منتجات مضافة، القسم كله بيختفي لوحده (مش بيسيب فراغ ولا عنوان فاضي).
+  لو الشبكة وقعت، القسم بيختفي برضه — مش بيظهر رسالة خطأ للعميل.
+
+  تغيير الألوان: من المتغيرات اللي فوق الـ CSS (--ec-blue / --ec-ink ...).
+  ============================================================================
+-->
+
+<section id="ec-products" dir="rtl" hidden>
+  <div class="ec-wrap">
+    <div class="ec-head">
+      <h2>منتجات إلكتروكير</h2>
+      <p>أجهزة وقطع متوفرة عندنا — كلها بضمان وتركيب.</p>
+    </div>
+    <div class="ec-grid" id="ec-products-grid"></div>
+  </div>
+</section>
+
+<style>
+  #ec-products {
+    --ec-blue: #13479e;
+    --ec-blue-soft: #e7eefb;
+    --ec-ink: #16233a;
+    --ec-ink-soft: #5b6b85;
+    --ec-border: #e2e8f2;
+    --ec-bg: #f4f6fb;
+    background: var(--ec-bg);
+    padding: 40px 16px;
+    font-family: inherit;
+  }
+  #ec-products .ec-wrap { max-width: 1080px; margin: 0 auto; }
+  #ec-products .ec-head { text-align: center; margin-bottom: 22px; }
+  #ec-products .ec-head h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--ec-ink);
+  }
+  #ec-products .ec-head p { margin: 0; font-size: 14px; color: var(--ec-ink-soft); }
+  #ec-products .ec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  #ec-products .ec-card {
+    background: #fff;
+    border: 1px solid var(--ec-border);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  #ec-products .ec-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: var(--ec-blue-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ec-blue);
+    font-size: 34px;
+  }
+  #ec-products .ec-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #ec-products .ec-body { padding: 12px 14px 14px; }
+  #ec-products .ec-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ec-ink);
+    margin: 0 0 4px;
+  }
+  #ec-products .ec-desc {
+    font-size: 12.5px;
+    color: var(--ec-ink-soft);
+    margin: 0 0 8px;
+    line-height: 1.6;
+  }
+  #ec-products .ec-price {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--ec-blue);
+  }
+  #ec-products .ec-price small { font-size: 11.5px; font-weight: 600; color: var(--ec-ink-soft); }
+</style>
+
+<script>
+(function () {
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvVUxpAIACrZx-EJHG8XtN8PFAfvLeFW02u99NnBwCNvRh8obVp8-Zm1JNmG9AH2Uw/exec';
+  var TOKEN = 'b8b19ec3b41db8416e8b4519253e1a01';
+  var section = document.getElementById('ec-products');
+  var grid = document.getElementById('ec-products-grid');
+  if (!section || !grid) return;
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function card(p) {
+    var thumb = p.image
+      ? '<div class="ec-thumb"><img loading="lazy" src="' + esc(p.image) + '" alt="' + esc(p.name) + '"></div>'
+      : '<div class="ec-thumb">⚙</div>';
+    var price = p.price > 0
+      ? '<div class="ec-price">' + esc(p.price) + ' <small>ج.م</small></div>'
+      : '';
+    var desc = p.desc ? '<p class="ec-desc">' + esc(p.desc) + '</p>' : '';
+    return '<div class="ec-card">' + thumb +
+      '<div class="ec-body"><p class="ec-name">' + esc(p.name) + '</p>' + desc + price + '</div></div>';
+  }
+
+  var url = ENDPOINT + '?token=' + encodeURIComponent(TOKEN) +
+    '&action=products&_=' + Date.now();
+
+  fetch(url, { method: 'GET', cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data || !data.ok || !data.products || !data.products.length) return;
+      grid.innerHTML = data.products.map(card).join('');
+      section.hidden = false;
+    })
+    .catch(function () { /* مفيش نت أو السكربت وقع: نسيب القسم مخفي */ });
+})();
+</script>
+</body></html>
