@@ -212,7 +212,9 @@ f.addEventListener('submit',function(e){
  var failed=document.getElementById('bFail');failed.style.display='none';
  function done(j){f.style.display='none';var t=document.getElementById('bThanks');t.style.display='block';
  var bc=document.getElementById('bCodes'),oc=document.getElementById('bOC'),cc=document.getElementById('bCC');
- if(bc&&oc){if(j&&j.order_code){oc.textContent=j.order_code;if(cc)cc.textContent=j.customer_code||'—';bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='';}else{bc.hidden=true;}}
+ var o='',c='';
+ if(j&&typeof j==='object'){o=(j.order_code==null?'':String(j.order_code)).trim();c=(j.customer_code==null?'':String(j.customer_code)).trim();}
+ if(bc&&oc){if(o||c){if(o)oc.textContent=o;if(cc)cc.textContent=c||'—';bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}else{bc.hidden=true;bc.style.display='none';}}
  t.scrollIntoView({block:'center'})}
  function fail(){sb.disabled=false;sb.textContent='ابعت الطلب';
   var m=['طلب حجز صيانة','الاسم: '+n,'التليفون: '+ph,'القرية/العنوان: '+ad,'الجهاز: '+ap,'المشكلة: '+pr,'الميعاد: '+tm];if(ov){m.splice(6,0,'العرض: '+OFF[ov]+(ov==='two'&&o2?' (الجهاز التاني: '+o2+')':''))}if(loc)m.push('الموقع: '+loc);
@@ -221,7 +223,7 @@ f.addEventListener('submit',function(e){
  var ctl=(typeof AbortController!=='undefined')?new AbortController():null,tmo=ctl?setTimeout(function(){ctl.abort()},30000):null;
  function fin(){if(tmo){clearTimeout(tmo);tmo=null}}
  function respOk(t){var s=String(t==null?'':t).trim();if(!s)return true;if(s.charAt(0)==='<')return false;var l=s.toLowerCase();if(l==='ok'||l==='success'||l==='true')return true;try{var j=JSON.parse(s);if(j&&(j.ok===true||j.success===true||j.result==='ok'||j.result==='success'||j.status==='ok'))return true;if(j&&(j.ok===false||j.success===false||j.error))return false}catch(err){}return false}
- fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec),signal:ctl?ctl.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){if(!respOk(t))throw new Error('unconfirmed');var j={};try{j=JSON.parse(t)||{}}catch(x){}fin();done(j)}).catch(function(){fin();fail()});
+ fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec),signal:ctl?ctl.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':t);if(!respOk(raw))throw new Error('unconfirmed');var j={};try{j=JSON.parse(raw)||{}}catch(x){j={}}if(!j||typeof j!=='object')j={};if(!j.order_code){var m1=raw.match(/EC-\d{4}-\d{4}/);if(m1)j.order_code=m1[0];}if(!j.customer_code){var m2=raw.match(/\bC-\d{4}\b/);if(m2)j.customer_code=m2[0];}try{window.__ecLastRaw=raw;window.__ecLastParsed=j;console.log('[EC] raw:',raw);console.log('[EC] parsed:',j);}catch(e){}fin();try{done(j)}catch(e){console.error('[EC] display failed:',e);}}).catch(function(e){try{console.warn('[EC] submit failed:',e);}catch(x){}fin();fail()});
 });
 ['name','phone','addr','app','prob'].forEach(function(k){f.elements[k].addEventListener('input',function(){f.elements[k].classList.remove('ec-bad')});f.elements[k].addEventListener('change',function(){f.elements[k].classList.remove('ec-bad')})});
 })();</script><!--
