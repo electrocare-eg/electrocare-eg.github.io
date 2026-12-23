@@ -1,3 +1,28 @@
+# إلكتروكير — https://electrocare-eg.github.io/
+# كل البوتات مسموح لها تقرأ الموقع، بما فيها بوتات البحث بالذكاء الاصطناعي.
+
 User-agent: *
 Allow: /
+
+# ChatGPT search (OpenAI) — لازم يكون مسموح عشان الموقع يظهر في نتايج بحث ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+# لما مستخدم في ChatGPT يطلب من البوت يفتح صفحة
+User-agent: ChatGPT-User
+Allow: /
+
+# تدريب موديلات OpenAI (مسموح عشان اسم إلكتروكير يبقى معروف للموديلات)
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://electrocare-eg.github.io/sitemap.xml
