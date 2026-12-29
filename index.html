@@ -210,6 +210,17 @@ footer p{color:#93a0b1;font-size:13.5px;margin:0 0 10px;max-width:280px}
  footer .cols{grid-template-columns:1fr}
 }
 
+.hero-off{margin:16px 0 0;font-size:15px;color:#E1FAF7;font-weight:700}
+.hero-off a{color:var(--acc);text-decoration:none;font-weight:800;border-bottom:1px dashed rgba(46,217,195,.5);padding-bottom:2px}
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.offer{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;text-decoration:none;transition:.16s}
+.offer:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.offer .oi{flex:none;background:var(--acc);color:#04211d;font-weight:900;font-size:15px;border-radius:14px;padding:10px 12px;min-width:64px;text-align:center}
+.offer b{display:block;color:var(--navy);font-size:19px;margin:0 0 6px}
+.offer p{margin:0 0 10px;color:#41525f;font-size:14px;line-height:1.9}
+.offer em{color:#0b6b60;font-style:normal;font-weight:800;font-size:14px}
+@media(max-width:760px){.offers{grid-template-columns:1fr}}
+
 .ctablock{background:linear-gradient(135deg,#0d1a2b,#0a1523);border:1px solid rgba(46,217,195,.28);border-radius:24px;padding:34px 30px;text-align:center}
 .ctablock h2{color:#fff;font-size:clamp(22px,2.6vw,32px);margin:0 0 10px}
 .ctablock p{color:var(--lite2);margin:0 auto 22px;max-width:560px;font-size:16px;line-height:1.9}
@@ -284,7 +295,14 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
   <h2>اطلب صيانة في دقيقة</h2>
   <p>سجّل اسمك ورقمك والعنوان، وإحنا نتصل بيك نتفق على الميعاد. السعر بنقوله بعد الفحص وقبل ما نبدأ الشغل.</p>
   <div class="ctabtns"><a class="ctabtn" href="order/">اطلب صيانة</a><a class="ctabtn2" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a></div>
-</div></div></section>
+</div></div></section><section class="sec" id="offers"><div class="wrap">
+ <h2 class="st">عروض إلكتروكير</h2>
+ <p class="sub">عروض سارية دلوقتي</p>
+ <div class="offers">
+  <a class="offer" href="order/?offer=inspection"><span class="oi">مجانًا</span><div><b>المعاينة ببلاش</b><p>وافقت على الإصلاح؟ المعاينة علينا. فني إلكتروكير بييجي لحد بيتك، يشوف العطل ويقولك الحل.</p><em>اطلب العرض</em></div></a>
+  <a class="offer" href="order/?offer=two"><span class="oi">40%</span><div><b>جهازين في زيارة واحدة</b><p>اطلب جهازين في زيارة واحدة وخصم 40% على الجهاز التاني.</p><em>اطلب العرض</em></div></a>
+ </div>
+</div></section>
 
 <section class="sec" id="fams"><div class="wrap">
   <h2 class="st">كل أجهزة بيتك في مكان واحد</h2>
@@ -348,52 +366,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
 <a class="fab" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.5-3.2 9 9 0 0 1-1.6-2.6c-.2-.6 0-1.2.3-1.6l.6-.7c.2-.2.5-.2.7.1l.9 1.5c.1.3.1.5-.1.7l-.4.5c-.2.2-.2.4 0 .7a8 8 0 0 0 2.9 2.4c.3.1.5.1.7-.1l.6-.7c.2-.2.4-.3.7-.2l1.6.8c.3.1.4.4.3.7Z"/></svg></a>
 <div class="mbar"><a class="b2" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a><a class="b1" href="order/">اطلب صيانة</a></div>
 
-<script>(function(){
-var ENDPOINT='https://script.google.com/macros/s/AKfycbx6aQuQCaB5zUWDvLP5rVV_6Bs26sAQL5fNi2sWLg8fe2occIVeFy1jv-we7duoBA_r_Q/exec';var f=document.getElementById('bookForm');if(!f)return;var SRCQ=(function(){var q='',r='';try{var p=new URLSearchParams(location.search);q=(p.get('src')||'').trim().slice(0,40);r=(p.get('ref')||'').trim().slice(0,80);if(q)sessionStorage.setItem('ec_src',q);if(r)sessionStorage.setItem('ec_ref',r);if(!q)q=sessionStorage.getItem('ec_src')||'';if(!r)r=sessionStorage.getItem('ec_ref')||'';}catch(e){}if(!q)q='direct';return {src:q,ref:r};})();
-var loc='',btn=document.getElementById('bLoc'),st=document.getElementById('bLocSt');
-function ar(n){return n.replace(/[\u0660-\u0669]/g,function(d){return d.charCodeAt(0)-1632})}
-btn.addEventListener('click',function(){
- if(!navigator.geolocation){st.className='ec-loc-st';st.textContent='المتصفح مش بيدعم تحديد الموقع، اكتب العنوان بالتفصيل.';return}
- st.className='ec-loc-st';st.textContent='بنحدد موقعك...';
- navigator.geolocation.getCurrentPosition(function(p){
-  loc='https://maps.google.com/?q='+p.coords.latitude.toFixed(6)+','+p.coords.longitude.toFixed(6);
-  st.className='ec-loc-st ok';st.textContent='تم تحديد موقعك ✓';btn.textContent='حدّث موقعي';
- },function(){loc='';st.className='ec-loc-st';st.textContent='مقدرناش نحدد الموقع. اسمح بالموقع من إعدادات المتصفح أو اكتب العنوان بالتفصيل.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
-});
-var OFF={};
-var offSel=f.elements.offer,ap2w=document.getElementById('bApp2wrap');
-function offUi(){ap2w.style.display=offSel.value==='two'?'block':'none'}
-offSel.addEventListener('change',offUi);
-Array.prototype.forEach.call(document.querySelectorAll('[data-offer]'),function(b){b.addEventListener('click',function(){offSel.value=b.getAttribute('data-offer');offUi();document.getElementById('book').scrollIntoView({behavior:'smooth',block:'start'})})});
-function bad(el,b){el.classList.toggle('ec-bad',b);return b}
-f.addEventListener('submit',function(e){
- e.preventDefault();
- var n=f.elements.name.value.trim(),ph=ar(f.elements.phone.value).replace(/[\s\-]/g,''),ad=f.elements.addr.value.trim(),ap=f.elements.app.value,pr=f.elements.prob.value.trim(),tm=f.elements.time.value;
- var okPh=/^(\+?20|0)?1[0125]\d{8}$/.test(ph)||/^0\d{8,10}$/.test(ph);
- var e1=bad(f.elements.name,!n),e2=bad(f.elements.phone,!okPh),e3=bad(f.elements.addr,!ad),e4=bad(f.elements.app,!ap),e5=bad(f.elements.prob,!pr);
- if(e1||e2||e3||e4||e5){var first=f.querySelector('.ec-bad');first.scrollIntoView({block:'center'});first.focus();return}
- var ov=offSel.value,o2=f.elements.app2.value;if(ov){pr=pr+' | العرض: '+OFF[ov]+(ov==='two'&&o2?' | الجهاز التاني: '+o2:'')}
- var rec={name:n,phone:ph,address:ad,appliance:ap,problem:pr,time:tm,location:loc,website:f.elements.website.value,src:SRCQ.src,source:(f.elements.source?f.elements.source.value:''),ref:SRCQ.ref,sent_at:new Date().toISOString()};
- if(f.elements.website.value){f.style.display='none';document.getElementById('bThanks').style.display='block';return}
- var sb=f.querySelector('.ec-send');sb.disabled=true;sb.textContent='بنبعت طلبك...';
- var failed=document.getElementById('bFail');failed.style.display='none';
- function done(j){f.style.display='none';var t=document.getElementById('bThanks');t.style.display='block';
- var bc=document.getElementById('bCodes'),oc=document.getElementById('bOC'),cc=document.getElementById('bCC');
- var o='',c='';
- if(j&&typeof j==='object'){o=(j.order_code==null?'':String(j.order_code)).trim();c=(j.customer_code==null?'':String(j.customer_code)).trim();}
- if(bc&&oc){if(o||c){if(o)oc.textContent=o;if(cc)cc.textContent=c||'—';bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}else{bc.hidden=true;bc.style.display='none';}}
- t.scrollIntoView({block:'center'})}
- function fail(){sb.disabled=false;sb.textContent='ابعت الطلب';
-  var m=['طلب حجز صيانة','الاسم: '+n,'التليفون: '+ph,'القرية/العنوان: '+ad,'الجهاز: '+ap,'المشكلة: '+pr,'الميعاد: '+tm];if(ov){m.splice(6,0,'العرض: '+OFF[ov]+(ov==='two'&&o2?' (الجهاز التاني: '+o2+')':''))}if(loc)m.push('الموقع: '+loc);
-  document.getElementById('bFailWa').href='https://wa.me/201095625658?text='+encodeURIComponent(m.join('\n'));failed.style.display='block'}
- if(!ENDPOINT){fail();return}
- var ctl=(typeof AbortController!=='undefined')?new AbortController():null,tmo=ctl?setTimeout(function(){ctl.abort()},30000):null;
- function fin(){if(tmo){clearTimeout(tmo);tmo=null}}
- function respOk(t){var s=String(t==null?'':t).trim();if(!s)return true;if(s.charAt(0)==='<')return false;var l=s.toLowerCase();if(l==='ok'||l==='success'||l==='true')return true;try{var j=JSON.parse(s);if(j&&(j.ok===true||j.success===true||j.result==='ok'||j.result==='success'||j.status==='ok'))return true;if(j&&(j.ok===false||j.success===false||j.error))return false}catch(err){}return false}
- fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec),signal:ctl?ctl.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':t);if(!respOk(raw))throw new Error('unconfirmed');var j={};try{j=JSON.parse(raw)||{}}catch(x){j={}}if(!j||typeof j!=='object')j={};if(!j.order_code){var m1=raw.match(/EC-\d{4}-\d{4}/);if(m1)j.order_code=m1[0];}if(!j.customer_code){var m2=raw.match(/\bC-\d{4}\b/);if(m2)j.customer_code=m2[0];}try{window.__ecLastRaw=raw;window.__ecLastParsed=j;console.log('[EC] raw:',raw);console.log('[EC] parsed:',j);}catch(e){}fin();try{done(j)}catch(e){console.error('[EC] display failed:',e);}}).catch(function(e){try{console.warn('[EC] submit failed:',e);}catch(x){}fin();fail()});
-});
-['name','phone','addr','app','prob'].forEach(function(k){f.elements[k].addEventListener('input',function(){f.elements[k].classList.remove('ec-bad')});f.elements[k].addEventListener('change',function(){f.elements[k].classList.remove('ec-bad')})});
-})();</script>
+
 <script>
 (function(){
  var b=document.getElementById('ec3b'),m=document.getElementById('ec3m');
