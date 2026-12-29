@@ -304,4 +304,11 @@ fm.addEventListener('submit',function(e){
   if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}
   t2.scrollIntoView({block:'center'});}).catch(function(){fail()});
 });
-</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "إلكتروكير", "description": "صيانة أجهزة منزلية في الواسطي والقرى المحيطة. فني يوصلك البيت، التكلفة بتتقال قبل الشغل.", "url": "https://electrocare-eg.github.io/", "telephone": "+201555943492", "areaServed": {"@type": "Place", "name": "الواسطي والقرى المحيطة"}, "address": {"@type": "PostalAddress", "addressRegion": "بني سويف", "addressCountry": "EG"}, "priceRange": "المعاينة 250 جنيه"}</script></body></html>
+</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "إلكتروكير", "description": "صيانة أجهزة منزلية في الواسطي والقرى المحيطة. فني يوصلك البيت، التكلفة بتتقال قبل الشغل.", "url": "https://electrocare-eg.github.io/", "telephone": "+201555943492", "areaServed": {"@type": "Place", "name": "الواسطي والقرى المحيطة"}, "address": {"@type": "PostalAddress", "addressRegion": "بني سويف", "addressCountry": "EG"}, "priceRange": "المعاينة 250 جنيه"}</script><div class="pwa" id="pwaBar"><p>ثبّت إلكتروكير على موبايلك — بيفتح زي التطبيق وبيوصلك أسرع.</p><button class="yes" id="pwaYes">ثبّت</button><button class="no" id="pwaNo">لأ</button></div>
+<script>
+(function(){try{var K='ecPwaHide';if(localStorage.getItem(K))return;var bar=document.getElementById('pwaBar');if(!bar)return;var d=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();d=e;bar.classList.add('on');});
+document.getElementById('pwaYes').addEventListener('click',function(){if(d){d.prompt();d=null;}bar.classList.remove('on');localStorage.setItem(K,'1');});
+document.getElementById('pwaNo').addEventListener('click',function(){bar.classList.remove('on');localStorage.setItem(K,'1');});
+}catch(e){}})();
+</script></body></html>

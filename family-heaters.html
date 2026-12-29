@@ -272,6 +272,28 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
 .fothers a:hover{border-color:var(--acc);color:var(--acc)}
 .fothers span{color:var(--lite2)}
 a.fchip{text-decoration:none;display:inline-block}
+.hd-search{position:relative}
+.hds-res{position:absolute;top:calc(100% + 6px);right:0;left:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.28);overflow:hidden;z-index:80;display:none}
+.hds-res.on{display:block}
+.hds-res a{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;text-decoration:none;color:var(--navy);font-size:14px;border-bottom:1px solid #eef2f5}
+.hds-res a:last-child{border-bottom:0}
+.hds-res a:hover{background:#E1FAF7}
+.hds-res span{color:#5b6b7a;font-size:12px;white-space:nowrap}
+.hds-res .no{padding:12px 14px;color:#5b6b7a;font-size:13px}
+.fsearch{margin:0 0 16px}
+.fsearch input{width:100%;max-width:460px;border:1px solid #d8e0e6;border-radius:999px;padding:12px 18px;font-family:inherit;font-size:15px;background:#fff;color:var(--navy)}
+.fgroups{display:grid;gap:14px}
+.fgroup h3{color:#fff;font-size:15px;margin:0 0 8px;font-weight:800}
+.fgroup h3 a{color:var(--acc);font-size:13px;font-weight:600;text-decoration:none;margin-inline-start:8px}
+.fgroup[hidden]{display:none}
+.fchip.is-span{cursor:default;opacity:.75}
+.pwa{position:fixed;left:14px;right:14px;bottom:14px;z-index:95;display:none;align-items:center;gap:12px;background:#0d1a2b;border:1px solid rgba(46,217,195,.4);border-radius:16px;padding:12px 14px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.pwa.on{display:flex}
+.pwa p{margin:0;color:#fff;font-size:14px;flex:1;line-height:1.6}
+.pwa button{border:0;border-radius:999px;padding:10px 16px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer}
+.pwa .yes{background:var(--acc);color:#04211d}
+.pwa .no{background:transparent;color:var(--lite2)}
+@media(max-width:768px){.pwa{bottom:84px}}
 .ph-panel{width:100%;aspect-ratio:1.35;background:linear-gradient(160deg,#0d1a2b,#080F1B);border:1px solid rgba(46,217,195,.28);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:12px;box-sizing:border-box}
 .ph-panel b{color:#fff;font-size:clamp(14px,1.5vw,22px);font-weight:800;line-height:1.4}
 .ph-panel i{display:block;width:44px;height:3px;background:var(--acc);border-radius:999px}
@@ -308,7 +330,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
     <a href="index.html#fams">الأقسام</a><a href="index.html#prices">الخدمات</a><a href="index.html#faults">الأعطال</a><a href="index.html#how">إزاي بنشتغل</a><a href="index.html#faq">أسئلة</a><a href="index.html#contact">اتصل بينا</a>
   </nav>
   <span class="hd-sp"></span>
-  <div class="hd-search" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ec3q" type="search" placeholder="دوّر على جهازك…" aria-label="دوّر على جهازك"/></div>
+  <div class="hd-search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ec3q" type="search" placeholder="دوّر على جهازك…" aria-label="دوّر على جهازك"/></div>
   <a class="btn btn-p" href="order/">اطلب صيانة</a>
   <button class="burger" id="ec3b" aria-label="القايمة" aria-expanded="false"><span></span></button>
 </div>
@@ -323,6 +345,10 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
   <div class="price q">السعر بعد الفحص</div>
   <div class="insp">المعاينة 250 جنيه</div>
   <div class="dgrid"><a class="dc" href="electric-heater.html"><img src="d-heater2.webp" alt="سخان كهرباء" loading="lazy"/><b>سخان كهرباء</b><span class="q">السعر بعد الفحص</span></a><a class="dc" href="gas-heater.html"><img src="d-heater.webp" alt="سخان غاز" loading="lazy"/><b>سخان غاز</b><span class="q">السعر بعد الفحص</span></a></div>
+  <h2 class="sec2" style="margin-top:30px">كل أعطال السخانات (٩ عطل)</h2>
+  <div class="fsearch"><input id="ffq" type="search" placeholder="دوّر على العطل… (مثال: تسريب، صوت، مش بيسخن)" aria-label="دوّر على العطل"/></div>
+  <div class="fgroups" id="fgr"><div class="fgroup" data-dev="سخان كهرباء"><h3>سخان كهرباء</h3><div class="fchips"><a class="fchip" href="electric-heater-not-heating.html">مش بيسخن</a><a class="fchip" href="electric-heater-water-leak.html">تسريب مياه</a><a class="fchip" href="electric-heater-electric-shock.html">بيكهرب</a><a class="fchip" href="electric-heater-thermostat-not-cutting.html">الترموستات مش بيفصل</a></div></div><div class="fgroup" data-dev="سخان غاز"><h3>سخان غاز</h3><div class="fchips"><a class="fchip" href="gas-heater-not-heating.html">مش بيسخن</a><a class="fchip" href="gas-heater-igniter-not-working.html">الولاعة مش بتشتغل</a><a class="fchip" href="gas-heater-gas-leak.html">تسريب غاز</a><a class="fchip" href="gas-heater-water-leak.html">تسريب مياه</a><a class="fchip" href="gas-heater-cuts-out.html">بيفصل فجأة</a></div></div></div>
+  <p class="fnote" id="fempty" hidden>مفيش عطل بالاسم ده في القسم. جرّب كلمة تانية، أو اطلب صيانة وفني يشوف الجهاز.</p>
   <a class="back" href="index.html">← رجوع للرئيسية</a>
 </div></section>
 </main>
@@ -339,4 +365,37 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
   </div>
   <div class="cop">© ٢٠٢٦ إلكتروكير — الواسطي والقرى المحيطة. كل الحقوق محفوظة.</div>
 </div></footer>
-<script>(function(){var b=document.getElementById('ec3b'),m=document.getElementById('ec3m');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script></body></html>
+<script>(function(){var b=document.getElementById('ec3b'),m=document.getElementById('ec3m');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script><script src="search-index.js"></script><script>
+(function(){
+var IDX=window.EC_IDX||[];
+function norm(s){return (s||'').replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[ؤئ]/g,'ء').replace(/\s+/g,' ').trim();}
+var q=document.getElementById('ec3q'); if(!q) return;
+var wrap=q.closest('.hd-search'); if(!wrap) return;
+var res=document.createElement('div'); res.className='hds-res'; wrap.appendChild(res);
+var items=IDX.map(function(x){return {n:x.n,u:x.u,t:x.t,k:norm(x.n)};});
+function render(list){ res.innerHTML='';
+ if(!list.length){ res.innerHTML='<div class="no">مفيش نتيجة. جرّب اسم جهاز أو عطل تاني.</div>'; res.classList.add('on'); return; }
+ list.slice(0,8).forEach(function(x){ var a=document.createElement('a'); a.href=x.u; var b=document.createElement('b'); b.textContent=x.n; var sp=document.createElement('span'); sp.textContent=x.t; a.appendChild(b); a.appendChild(sp); res.appendChild(a); });
+ res.classList.add('on'); }
+q.addEventListener('input',function(){ var t=norm(q.value); if(t.length<2){ res.classList.remove('on'); return; }
+ var starts=[],has=[]; items.forEach(function(x){ if(x.k.indexOf(t)===0) starts.push(x); else if(x.k.indexOf(t)>-1) has.push(x); }); render(starts.concat(has)); });
+q.addEventListener('keydown',function(e){ if(e.key==='Enter'){ var a=res.querySelector('a'); if(a){ e.preventDefault(); location.href=a.href; } } });
+document.addEventListener('click',function(e){ if(!wrap.contains(e.target)) res.classList.remove('on'); });
+})();
+</script><script>
+(function(){var q=document.getElementById('ffq');if(!q)return;var empty=document.getElementById('fempty');
+function norm(s){return (s||'').replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[ؤئ]/g,'ء').replace(/\s+/g,' ').trim();}
+var groups=[].slice.call(document.querySelectorAll('.fgroup'));
+q.addEventListener('input',function(){var t=norm(q.value);var any=false;
+ groups.forEach(function(g){var hit=0;var chips=[].slice.call(g.querySelectorAll('.fchip'));
+  chips.forEach(function(c){var m=!t||norm(c.textContent).indexOf(t)>-1;c.style.display=m?'':'none';if(m)hit++;});
+  var show=!t||hit>0; g.hidden=!show; if(show)any=true;});
+ if(empty)empty.hidden=any;});})();
+</script><div class="pwa" id="pwaBar"><p>ثبّت إلكتروكير على موبايلك — بيفتح زي التطبيق وبيوصلك أسرع.</p><button class="yes" id="pwaYes">ثبّت</button><button class="no" id="pwaNo">لأ</button></div>
+<script>
+(function(){try{var K='ecPwaHide';if(localStorage.getItem(K))return;var bar=document.getElementById('pwaBar');if(!bar)return;var d=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();d=e;bar.classList.add('on');});
+document.getElementById('pwaYes').addEventListener('click',function(){if(d){d.prompt();d=null;}bar.classList.remove('on');localStorage.setItem(K,'1');});
+document.getElementById('pwaNo').addEventListener('click',function(){bar.classList.remove('on');localStorage.setItem(K,'1');});
+}catch(e){}})();
+</script></body></html>
