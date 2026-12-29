@@ -254,8 +254,6 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
     <div class="fld fld-full"><label for="oDev">الجهاز</label><select id="oDev"><option value="">اختار الجهاز</option></select></div>
     <div class="fld fld-full"><label for="oFlt">العطل</label><select id="oFlt"><option value="">مش متأكد من العطل</option></select></div>
   </details>
-  <div class="fld fld-full"><label for="oOffer">العرض</label><select id="oOffer" name="offer"><option value="">من غير عرض</option><option value="inspection">المعاينة ببلاش</option><option value="two">جهازين بخصم 40%</option></select></div>
-  <div class="fld fld-full" id="oDev2wrap" hidden><label for="oDev2">الجهاز التاني</label><select id="oDev2"><option value="">اختار الجهاز التاني</option></select></div>
   <div class="fld fld-full"><label for="oNotes">ملاحظات <small>(اختياري)</small></label><textarea id="oNotes" name="notes" placeholder="العطل بيحصل امتى، أو أي تفاصيل تفيد الفني"></textarea></div>
   <div style="position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);opacity:0;pointer-events:none" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>
   <div class="fld fld-full fld-send"><button type="submit" class="ec-btn ec-send">ابعت الطلب</button></div>
@@ -282,11 +280,6 @@ if(oDev){Object.keys(S2N).forEach(function(k){var o=document.createElement('opti
  oDev.addEventListener('change',function(){var k=oDev.value;oFlt.innerHTML='';var o=document.createElement('option');o.value='';o.textContent='مش متأكد من العطل';oFlt.appendChild(o);
   (DEVF[k]||[]).forEach(function(f){var x=document.createElement('option');x.value=f;x.textContent=f;oFlt.appendChild(x);});});
  if(dev){oDev.value=dev;oDev.dispatchEvent(new Event('change'));if(flts.length){oFlt.value=flts[0];}}}
-var oOffer=document.getElementById('oOffer'),oDev2=document.getElementById('oDev2'),oDev2w=document.getElementById('oDev2wrap');
-if(oDev2){Object.keys(S2N).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=S2N[k];oDev2.appendChild(o);});}
-var OFFV={inspection:'المعاينة ببلاش',two:'جهازين بخصم 40%'};
-function offUi(){ if(!oOffer||!oDev2w)return; var two=oOffer.value==='two'; oDev2w.hidden=!two; if(two){oDev2w.removeAttribute('hidden');} }
-if(oOffer){ oOffer.addEventListener('change',offUi); try{var _of=new URLSearchParams(location.search).get('offer'); if(_of&&OFFV[_of]){oOffer.value=_of;}}catch(e){} offUi(); }
 var fm=document.getElementById('orderForm'),sb=fm.querySelector('.ec-send');
 function ar(n){return n.replace(/[٠-٩]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-1584)})}
 function bad(el,b){el.classList.toggle('ec-bad',b);return b}
@@ -298,12 +291,11 @@ fm.addEventListener('submit',function(e){
  var okPh=/^(\+?20|0)?1[0125]\d{8}$/.test(ph)||/^0\d{8,10}$/.test(ph);
  if(bad(fm.elements.name,!n)|bad(fm.elements.phone,!okPh)|bad(fm.elements.addr,!ad)){var f=fm.querySelector('.ec-bad');f.scrollIntoView({block:'center'});f.focus();return}
  var prob=[];if(flts.length)prob.push('الأعطال: '+flts.join('، '));if(nt)prob.push('ملاحظات: '+nt);if(!prob.length)prob.push('من غير تفاصيل');
- var offerVal=oOffer?oOffer.value:'',offerLbl=OFFV[offerVal]||'',dev2Name=(offerVal==='two'&&oDev2)?(S2N[oDev2.value]||oDev2.value||''):'';
- var rec={name:n,phone:ph,address:ad,appliance:devName||'غير محدد',problem:prob.join(' | '),time:'في أقرب وقت',location:'',website:fm.elements.website.value,src:'order',source:'',ref:dev,device:dev,faults:flts.join('|'),offer:offerVal,offer_label:offerLbl,device2:dev2Name,sent_at:new Date().toISOString()};
+ var rec={name:n,phone:ph,address:ad,appliance:devName||'غير محدد',problem:prob.join(' | '),time:'في أقرب وقت',location:'',website:fm.elements.website.value,src:'order',source:'',ref:dev,device:dev,faults:flts.join('|'),sent_at:new Date().toISOString()};
  if(fm.elements.website.value){fm.style.display='none';document.getElementById('oThanks').style.display='block';return}
  sb.disabled=true;sb.textContent='بنبعت طلبك...';var failed=document.getElementById('oFail');failed.style.display='none';
  function fail(){sb.disabled=false;sb.textContent='ابعت الطلب';
-  var m=['طلب صيانة','الاسم: '+n,'التليفون: '+ph,'العنوان: '+ad];if(devName)m.push('الجهاز: '+devName);if(flts.length)m.push('الأعطال: '+flts.join('، '));if(offerLbl)m.push('العرض: '+offerLbl);if(dev2Name)m.push('الجهاز التاني: '+dev2Name);if(nt)m.push('ملاحظات: '+nt);
+  var m=['طلب صيانة','الاسم: '+n,'التليفون: '+ph,'العنوان: '+ad];if(devName)m.push('الجهاز: '+devName);if(flts.length)m.push('الأعطال: '+flts.join('، '));if(nt)m.push('ملاحظات: '+nt);
   document.getElementById('oFailWa').href='https://wa.me/201095625658?text='+encodeURIComponent(m.join('\n'));failed.style.display='block'}
  if(!ENDPOINT){fail();return}
  fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':raw===undefined?'':t);var s=raw.trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
