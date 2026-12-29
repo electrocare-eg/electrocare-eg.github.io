@@ -297,7 +297,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
    <div class="fchips" id="fc"><button type="button" class="fchip" aria-pressed="false" data-f="مش بتشفط">مش بتشفط<small>من ٣٩٩ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="صوتها عالي">صوتها عالي<small>من ٣٩٩ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="الكابل مش بيتسحب">الكابل مش بيتسحب<small>من ٣٩٩ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="بتسخن وبتفصل">بتسخن وبتفصل<small>من ٣٩٩ جنيه</small></button></div>
    
    <div class="cta2">
-     <a class="btnp" id="go" href="../order/index.html">اطلب صيانة</a>
+     <a class="btnp" id="go" href="order/">اطلب صيانة</a>
      <a class="btno" href="https://wa.me/201095625658?text=عايز صيانة مكنسة كهربائية" target="_blank" rel="noopener noreferrer">واتساب</a>
      <a class="btno" href="tel:+201555943492">اتصل بينا</a>
    </div>
@@ -310,7 +310,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
  var SLUG="vacuum",sel=[];
  var fc=document.getElementById('fc'),go=document.getElementById('go');
  function upd(){
-   var u='../order/index.html?device='+encodeURIComponent(SLUG);
+   var u='order/?device='+encodeURIComponent(SLUG);
    if(sel.length)u+='&faults='+encodeURIComponent(sel.join('|'));
    go.setAttribute('href',u);
  }
@@ -328,7 +328,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
 <footer><div class="wrap">
   <div class="cols">
     <div>
-      <div class="flogo"><img src="https://electrocare-eg.github.io/preview2/electrocare-logo-white.png" alt="إلكتروكير"/></div>
+      <div class="flogo"><img src="https://electrocare-eg.github.io/preview2/electrocare-logo-navy.png" alt="إلكتروكير"/></div>
       <p>صيانة الأجهزة المنزلية في الواسطي والقرى المحيطة. سعر معلن قبل الشغل وضمان على الصيانة.</p>
       <a href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب: 01095625658</a>
     </div>
