@@ -74,7 +74,7 @@ form.ec-book .ec-bad{border-color:#e2574c;background:#fff6f5}
 .ec-thanks .ec-tick{width:56px;height:56px;border-radius:50%;background:var(--tint);color:#0b6b60;font-size:28px;display:grid;place-items:center;margin:0 auto 12px;font-weight:800}
 .ec-thanks h3{margin:0 0 8px;font-size:22px;color:var(--navy)}
 .ec-thanks p{color:#41525f;font-size:14.5px;margin:8px auto;max-width:420px;line-height:1.7}
-.ec-codes{display:flex;gap:14px;justify-content:center;margin:14px 0}
+.ec-codes{display:flex;gap:14px;justify-content:center;margin:14px 0}.ec-codes[hidden]{display:none}
 .ec-codes>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 22px}
 .ec-codes span{display:block;font-size:12px;color:var(--mut)}
 .ec-codes b{font-size:18px;letter-spacing:.5px}
@@ -303,10 +303,10 @@ fm.addEventListener('submit',function(e){
   var m=['طلب صيانة','الاسم: '+n,'التليفون: '+ph,'العنوان: '+ad];if(devName)m.push('الجهاز: '+devName);if(flts.length)m.push('الأعطال: '+flts.join('، '));if(nt)m.push('ملاحظات: '+nt);
   document.getElementById('oFailWa').href='https://wa.me/201095625658?text='+encodeURIComponent(m.join('\n'));failed.style.display='block'}
  if(!ENDPOINT){fail();return}
- fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':raw===undefined?'':t);var s=raw.trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
+ fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var s=String(t==null?'':t).trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
   var o=jj.order_code||(s.match(/EC-\d{4}-\d{4}/)||[''])[0],c=jj.customer_code||(s.match(/\bC-\d{4}\b/)||[''])[0];
   fm.style.display='none';var t2=document.getElementById('oThanks');t2.style.display='block';
-  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}
+  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}else{var bc2=document.getElementById('oCosts');if(bc2){bc2.style.display='none';bc2.setAttribute('hidden','');}}
   t2.scrollIntoView({block:'center'});}).catch(function(){fail()});
 });
 </script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "إلكتروكير", "description": "صيانة أجهزة منزلية في محافظة بني سويف. فني يوصلك البيت، التكلفة بتتقال قبل الشغل.", "url": "https://electrocare-eg.github.io/", "telephone": "+201555943492", "areaServed": {"@type": "Place", "name": "محافظة بني سويف"}, "address": {"@type": "PostalAddress", "addressRegion": "بني سويف", "addressCountry": "EG"}, "priceRange": "المعاينة 250 جنيه"}</script><div class="pwa" id="pwaBar"><p>ثبّت إلكتروكير على موبايلك — بيفتح زي التطبيق وبيوصلك أسرع.</p><button class="yes" id="pwaYes">ثبّت</button><button class="no" id="pwaNo">لأ</button></div>
