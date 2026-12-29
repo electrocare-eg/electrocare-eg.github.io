@@ -294,7 +294,8 @@ section[id]{scroll-margin-top:150px}
 }
 
 /* ===== animated hero (CSS only) ===== */
-.hero-art{position:relative;display:grid;place-items:center;overflow:visible}
+html,body{overflow-x:hidden;max-width:100%}
+.hero-art{position:relative;display:grid;place-items:center;overflow:hidden;padding:6px 0}
 .orb{--ir:27px;position:relative;width:min(420px,100%);aspect-ratio:1/1;margin:0 auto}
 .orb-ring{position:absolute;inset:var(--ir);border-radius:50%;border:1px dashed rgba(46,217,195,.34)}
 .orb-ring2{position:absolute;inset:calc(var(--ir) + 12%);border-radius:50%;border:1px solid rgba(255,255,255,.06)}
