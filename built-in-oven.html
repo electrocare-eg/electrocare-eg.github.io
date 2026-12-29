@@ -272,6 +272,14 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
 .fothers a:hover{border-color:var(--acc);color:var(--acc)}
 .fothers span{color:var(--lite2)}
 a.fchip{text-decoration:none;display:inline-block}
+.ph-panel{width:100%;aspect-ratio:1.35;background:linear-gradient(160deg,#0d1a2b,#080F1B);border:1px solid rgba(46,217,195,.28);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:12px;box-sizing:border-box}
+.ph-panel b{color:#fff;font-size:clamp(14px,1.5vw,22px);font-weight:800;line-height:1.4}
+.ph-panel i{display:block;width:44px;height:3px;background:var(--acc);border-radius:999px}
+.ph-panel small{color:var(--lite2);font-size:11px}
+.devimg .ph-panel{aspect-ratio:1.1;min-height:280px}
+.devimg:has(.ph-panel){background:none;padding:0;border:0}
+.fcard:has(.ph-panel){background:none;padding:0}
+.dgrid a.dc:has(.ph-panel),.dcard:has(.ph-panel){background:transparent}
 @media(max-width:980px){.fpgrid{grid-template-columns:1fr;gap:22px}}
 
 @media(max-width:560px){.hd-in{gap:10px;height:76px}.hd-logo img{height:44px}.hd-search{display:none}.btn.btn-p{padding:10px 14px;font-size:14px;white-space:nowrap}.dgrid{grid-template-columns:1fr 1fr;gap:10px}.dgrid a.dc{padding:10px}.dgrid a.dc b{font-size:13px}.dform .row2{grid-template-columns:1fr}}
@@ -311,7 +319,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": null}, {"@type": "ListItem", "position": 2, "name": "الطبخ", "item": "https://electrocare-eg.github.io/family-cooking.html"}, {"@type": "ListItem", "position": 3, "name": "فرن بلت إن", "item": "https://electrocare-eg.github.io/built-in-oven.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "صيانة فرن بلت إن", "description": "صيانة فرن بلت إن في البيت في الواسطي والقرى المحيطة.", "serviceType": "صيانة أجهزة منزلية", "category": "الطبخ", "url": "https://electrocare-eg.github.io/built-in-oven.html", "areaServed": {"@type": "Place", "name": "الواسطي والقرى المحيطة"}, "provider": {"@type": "LocalBusiness", "name": "إلكتروكير", "telephone": "+201555943492", "url": "https://electrocare-eg.github.io/"}}</script><div class="wrap"><div class="crumb"><a href="index.html">الرئيسية</a> / <a href="family-cooking.html">الطبخ</a> / فرن بلت إن</div></div>
 <section class="pg"><div class="wrap">
  <div class="dev">
-  <div class="devimg"><img src="d-oven.webp" alt="صيانة فرن بلت إن" /></div>
+  <div class="devimg"><img src="d-oven.webp" alt="صيانة فرن بلت إن"/></div>
   <div>
    <h1>صيانة فرن بلت إن</h1>
    <div class="price q">السعر بعد الفحص</div>

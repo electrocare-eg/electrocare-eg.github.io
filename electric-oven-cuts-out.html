@@ -272,6 +272,14 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
 .fothers a:hover{border-color:var(--acc);color:var(--acc)}
 .fothers span{color:var(--lite2)}
 a.fchip{text-decoration:none;display:inline-block}
+.ph-panel{width:100%;aspect-ratio:1.35;background:linear-gradient(160deg,#0d1a2b,#080F1B);border:1px solid rgba(46,217,195,.28);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:12px;box-sizing:border-box}
+.ph-panel b{color:#fff;font-size:clamp(14px,1.5vw,22px);font-weight:800;line-height:1.4}
+.ph-panel i{display:block;width:44px;height:3px;background:var(--acc);border-radius:999px}
+.ph-panel small{color:var(--lite2);font-size:11px}
+.devimg .ph-panel{aspect-ratio:1.1;min-height:280px}
+.devimg:has(.ph-panel){background:none;padding:0;border:0}
+.fcard:has(.ph-panel){background:none;padding:0}
+.dgrid a.dc:has(.ph-panel),.dcard:has(.ph-panel){background:transparent}
 @media(max-width:980px){.fpgrid{grid-template-columns:1fr;gap:22px}}
 
 @media(max-width:560px){.hd-in{gap:10px;height:76px}.hd-logo img{height:44px}.hd-search{display:none}.btn.btn-p{padding:10px 14px;font-size:14px;white-space:nowrap}.dgrid{grid-template-columns:1fr 1fr;gap:10px}.dgrid a.dc{padding:10px}.dgrid a.dc b{font-size:13px}.dform .row2{grid-template-columns:1fr}}
@@ -335,7 +343,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
    <a class="back" href="electric-oven.html">← رجوع لصفحة فرن كهربائي</a>
   </div>
   <aside>
-   <div class="fcard"><img src="d-electriccooker.webp" alt="فرن كهربائي" loading="lazy"/><b>فرن كهربائي</b><a href="electric-oven.html">صفحة فرن كهربائي</a></div>
+   <div class="fcard"><div class="ph-panel"><b>فرن كهربائي</b><i></i><small>صورة الجهاز قريبًا</small></div><b>فرن كهربائي</b><a href="electric-oven.html">صفحة فرن كهربائي</a></div>
    <h2 class="sec2">باقي أعطال فرن كهربائي</h2>
    <ul class="fothers"><li><a href="electric-oven-not-heating.html">مش بيسخن</a></li><li><a href="electric-oven-uneven-heat.html">الحرارة مش مضبوطة</a></li><li><a href="electric-oven-fan-not-working.html">المروحة مش شغالة</a></li></ul>
   </aside>
