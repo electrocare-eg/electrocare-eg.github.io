@@ -9,7 +9,16 @@
   <url><loc>https://electrocare-eg.github.io/family-screens.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://electrocare-eg.github.io/family-small.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://electrocare-eg.github.io/air-cooler.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/built-in-oven-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/built-in-oven-fan-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/built-in-oven-igniter-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/built-in-oven-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/built-in-oven-uneven-heat.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/built-in-oven.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/ceramic-hob-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/ceramic-hob-touch-not-responding.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/ceramic-hob-uneven-heat.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/ceramic-hob-zones-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/ceramic-hob.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/chest-freezer-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/chest-freezer-excess-ice.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -17,7 +26,17 @@
   <url><loc>https://electrocare-eg.github.io/chest-freezer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/chest-freezer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/coffee-machine.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/cooker-burners-not-lighting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/cooker-gas-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/cooker-grill-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/cooker-oven-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/cooker-weak-flame.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/cooker.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dishwasher-not-draining.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dishwasher-not-heating-water.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dishwasher-poor-cleaning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dishwasher-program-stops.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dishwasher-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/dishwasher.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/display-fridge-coil-ice.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/display-fridge-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -25,8 +44,21 @@
   <url><loc>https://electrocare-eg.github.io/display-fridge-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/display-fridge-weak-cooling.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/display-fridge.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dryer-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dryer-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dryer-not-drying.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dryer-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/dryer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/dryer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-heater-electric-shock.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-heater-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-heater-thermostat-not-cutting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-heater-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/electric-heater.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-oven-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-oven-fan-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-oven-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/electric-oven-uneven-heat.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/electric-oven.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/food-processor.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/fridge-bad-smell.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -36,15 +68,33 @@
   <url><loc>https://electrocare-eg.github.io/fridge-warm-food.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/fridge-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/fridge.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-heater-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-heater-gas-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-heater-igniter-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-heater-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-heater-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/gas-heater.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-hob-burners-not-lighting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-hob-gas-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-hob-igniter-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/gas-hob-weak-flame.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/gas-hob.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/kneader.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/microwave-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/microwave-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/microwave-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/microwave-sparking.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/microwave-turntable-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/microwave.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/minibar-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/minibar-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/minibar-not-cooling.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/minibar-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/minibar.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/range-hood-fan-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/range-hood-light-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/range-hood-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/range-hood-not-extracting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/range-hood.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/top-washer-loud-drain.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/top-washer-loud-spin.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -53,6 +103,11 @@
   <url><loc>https://electrocare-eg.github.io/top-washer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/top-washer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/tv.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/twin-tub-drum-banging.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/twin-tub-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/twin-tub-tub-not-spinning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/twin-tub-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/twin-tub-weak-drain.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/twin-tub.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/upright-freezer-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/upright-freezer-ice-buildup.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
