@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#080F1B;--navy:#080F1B;--ink:#0d1725;--mut:#5C6B7A;--acc:#2ED9C3;--card:#fff;--line:#E5EBF0;--tint:rgba(46,217,195,.14);--r:18px;--light:#E8EEF5;--lite2:#A9B6C6}
+:root{--bg:#080F1B;--navy:#080F1B;--ink:#0d1725;--mut:#5C6B7A;--acc:#2ED9C3;--card:#fff;--line:#E5EBF0;--tint:#E1FAF7;--r:18px;--light:#E8EEF5;--lite2:#A9B6C6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--light);font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
@@ -104,7 +104,7 @@ form.ec-book .ec-bad{border-color:#e2574c;background:#fff6f5}
 .fams{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;align-items:start}
 .fam{background:#fff;border-radius:var(--r);padding:18px 10px 14px;text-align:center;text-decoration:none;box-shadow:0 6px 18px rgba(8,15,27,.05);border:1px solid var(--line);transition:.16s}
 .fam:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(8,15,27,.10);border-color:rgba(46,217,195,.55)}
-.fampic{display:block;height:104px;border-radius:14px;background:#FAF3EA;margin:0 auto 10px;overflow:hidden}
+.fampic{display:block;height:104px;border-radius:14px;background:#E1FAF7;margin:0 auto 10px;overflow:hidden}
 .fampic img{width:100%;height:100%;object-fit:contain;display:block}
 .fampic.ph{background:var(--tint);display:grid;place-items:center;color:#0b6b60}
 .fampic.ph svg{width:44px;height:44px}
@@ -220,12 +220,12 @@ footer p{color:#93a0b1;font-size:13.5px;margin:0 0 10px;max-width:280px}
 .dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .dgrid a.dc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.16s}
 .dgrid a.dc:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.18)}
-.dgrid a.dc img{width:100%;aspect-ratio:1.35;object-fit:contain;background:var(--tint);border-radius:14px}
+.dgrid a.dc img{width:100%;aspect-ratio:1.35;object-fit:contain;background:#E1FAF7;border-radius:14px}
 .dgrid a.dc b{font-size:15px;color:var(--navy)}
-.dgrid a.dc span{font-size:13px;color:#0b6b60;background:var(--tint);border-radius:999px;padding:3px 10px;font-weight:700}
+.dgrid a.dc span{font-size:13px;color:#0b6b60;background:#E1FAF7;border-radius:999px;padding:3px 10px;font-weight:700}
 .dgrid a.dc span.q{color:#5b6b7a;background:#eef2f5}
 .dev{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start;padding:26px 0 10px}
-.devimg{background:var(--tint);border-radius:22px;padding:18px;display:grid;place-items:center}
+.devimg{background:#E1FAF7;border-radius:22px;padding:18px;display:grid;place-items:center}
 .devimg img{width:100%;max-width:520px;height:auto}
 .dev h1{margin:0 0 8px}
 .price{display:inline-block;background:var(--acc);color:#04211d;font-weight:800;border-radius:999px;padding:7px 16px;font-size:16px;margin:0 0 18px}
@@ -252,17 +252,33 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
 .back{display:inline-block;margin:18px 0 0;color:var(--acc);text-decoration:none;font-weight:700;font-size:14px}
 @media(max-width:980px){.dgrid{grid-template-columns:repeat(2,1fr)}.dev{grid-template-columns:1fr;gap:20px}}
 @media(max-width:560px){.hd-in{gap:10px;height:76px}.hd-logo img{height:44px}.hd-search{display:none}.btn.btn-p{padding:10px 14px;font-size:14px;white-space:nowrap}.dgrid{grid-template-columns:1fr 1fr;gap:10px}.dgrid a.dc{padding:10px}.dgrid a.dc b{font-size:13px}.dform .row2{grid-template-columns:1fr}}
+
+@media(max-width:768px){.fab{display:none!important}}
+@media(max-width:560px){.hd .btn.btn-p{padding:9px 13px;font-size:13px;flex:0 0 auto;white-space:nowrap;box-shadow:none;border-radius:999px}.hero .lead{font-size:15px;line-height:1.8;margin:12px 0 0}}
+
+.hd-logo img{height:46px;width:auto;max-width:220px;object-fit:contain}
+footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
+@media(max-width:560px){.hero-art{display:none}.hd-logo img{height:34px;max-width:160px}footer .flogo img{height:44px;max-width:190px}}
+
+.opick{margin:0 0 14px}.opick summary{list-style:none;cursor:pointer;background:#F1F6F8;border:1px solid #DCE6EC;border-radius:12px;padding:13px 16px;font-weight:800;color:#0d1725;font-size:15px;display:flex;align-items:center;justify-content:space-between}
+.opick summary::-webkit-details-marker{display:none}
+.opick summary span{font-weight:600;color:#5C6B7A;font-size:13px}
+.opick summary:after{content:"+";font-size:20px;color:#0b6b60;font-weight:800}
+.opick[open] summary:after{content:"−"}
+.opick .fld{margin-top:12px}
+@media(min-width:900px){.fams{grid-template-columns:repeat(3,1fr);gap:16px}.fams .fam{padding:16px}.fams .fam b{font-size:18px}}
+@media(max-width:899px){.fams{grid-template-columns:repeat(2,1fr);gap:12px}.fams .fam b{font-size:15px}}
 </style>
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
-  <a class="hd-logo" href="#top"><img src="https://electrocare-eg.github.io/logo-cairo.png" alt="إلكتروكير"/></a>
+  <a class="hd-logo" href="#top"><img src="https://electrocare-eg.github.io/preview2/electrocare-logo-white.png" alt="إلكتروكير"/></a>
   <nav class="nav">
     <a href="#fams">الأقسام</a><a href="#prices">الخدمات والأسعار</a><a href="#faults">الأعطال</a><a href="#how">إزاي بنشتغل</a><a href="#faq">أسئلة</a><a href="#contact">اتصل بينا</a>
   </nav>
   <span class="hd-sp"></span>
   <div class="hd-search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ec3q" type="search" placeholder="دوّر على جهازك…" aria-label="دوّر على جهازك"/></div>
-  <a class="btn btn-p" href="#book">اطلب صيانة</a>
+  <a class="btn btn-p" href="order/">اطلب صيانة</a>
   <button class="burger" id="ec3b" aria-label="القايمة" aria-expanded="false"><span></span></button>
 </div>
 <div class="mnav" id="ec3m"><div class="wrap">
@@ -276,14 +292,14 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
   <div>
    <h1>صيانة فريزر رأسي</h1>
    <div class="price q">السعر بعد الفحص</div>
-   <div class="insp">المعاينة بتبدأ من ٢٥٠ جنيه</div>
+   <div class="insp">المعاينة ٢٥٠ جنيه</div>
    <h2 class="sec2">بنصلح فيه إيه؟</h2>
    <div class="fchips" id="fc"><button type="button" class="fchip" aria-pressed="false" data-f="مش بيجمّد">مش بيجمّد<small>من ٢٥٠ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="تكوين تلج">تكوين تلج<small>من ٣٥٠ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="الباب مش بيقفل">الباب مش بيقفل<small>من ٢٥٠ جنيه</small></button><button type="button" class="fchip" aria-pressed="false" data-f="بتسرب مياه">بتسرب مياه<small>من ٢٥٠ جنيه</small></button></div>
    <p class="fnote">لو الفحص بيّن إن العطل محتاج أكتر من قطعة: من ٣٥٠ جنيه. ضفيرة الكهرباء: من ٥٥٠ جنيه. شحن غاز أو تركيب كباس: من ٨٠٠ جنيه (من غير تمن المواد).</p>
    <div class="cta2">
-     <a class="btnp" id="go" href="../order/index.html">اطلب صيانة</a>
+     <a class="btnp" id="go" href="order/">اطلب صيانة</a>
      <a class="btno" href="https://wa.me/201095625658?text=عايز صيانة فريزر رأسي" target="_blank" rel="noopener noreferrer">واتساب</a>
-     <a class="btno" href="tel:01095625658">اتصل بينا</a>
+     <a class="btno" href="tel:+201555943492">اتصل بينا</a>
    </div>
    <a class="back" href="family-cooling.html">← كل التبريد</a>
   </div>
@@ -294,7 +310,7 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
  var SLUG="upright-freezer",sel=[];
  var fc=document.getElementById('fc'),go=document.getElementById('go');
  function upd(){
-   var u='../order/index.html?device='+encodeURIComponent(SLUG);
+   var u='order/?device='+encodeURIComponent(SLUG);
    if(sel.length)u+='&faults='+encodeURIComponent(sel.join('|'));
    go.setAttribute('href',u);
  }
@@ -312,13 +328,13 @@ h2.sec2{font-size:20px;color:#fff;margin:0 0 12px}
 <footer><div class="wrap">
   <div class="cols">
     <div>
-      <div class="flogo"><img src="https://electrocare-eg.github.io/logo-cairo.png" alt="إلكتروكير"/></div>
+      <div class="flogo"><img src="https://electrocare-eg.github.io/preview2/electrocare-logo-navy.png" alt="إلكتروكير"/></div>
       <p>صيانة الأجهزة المنزلية في الواسطي والقرى المحيطة. سعر معلن قبل الشغل وضمان على الصيانة.</p>
       <a href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب: 01095625658</a>
     </div>
-    <div><h4>للعملاء</h4><a href="#faq">أسئلة شائعة</a><a href="#book">احجز صيانة</a><a href="about.html">عن إلكتروكير</a></div>
+    <div><h4>للعملاء</h4><a href="#faq">أسئلة شائعة</a><a href="order/">احجز صيانة</a><a href="about.html">عن إلكتروكير</a></div>
     <div><h4>الخدمات</h4><a href="#fams">كل الأجهزة</a><a href="#prices">الأسعار</a><a href="#faults">الأعطال</a></div>
-    <div><h4>تواصل</h4><a href="tel:+201095625658" dir="ltr">0109 562 5658</a><a href="terms.html">الشروط والأحكام</a><a href="privacy.html">الخصوصية</a></div>
+    <div><h4>تواصل</h4><a href="tel:+201555943492" dir="ltr">اتصال: 01555943492</a><a href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer" dir="ltr">واتساب: 01095625658</a><a href="terms.html">الشروط والأحكام</a><a href="privacy.html">الخصوصية</a></div>
   </div>
   <div class="cop">© ٢٠٢٦ إلكتروكير — الواسطي والقرى المحيطة. كل الحقوق محفوظة.</div>
 </div></footer>
