@@ -1,0 +1,306 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>اطلب صيانة أجهزة منزلية | إلكتروكير</title><meta name="description" content="اطلب صيانة جهازك المنزلي في الواسطي والقرى المحيطة: سجل اسمك ورقمك والعنوان وإحنا نتصل بيك نتفق على الميعاد. المعاينة ٢٥٠ جنيه"/><meta name="theme-color" content="#080F1B"/><link rel="icon" href="https://electrocare-eg.github.io/favicon.png"/><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet"/><style>
+:root{--bg:#080F1B;--navy:#080F1B;--ink:#0d1725;--mut:#5C6B7A;--acc:#2ED9C3;--card:#fff;--line:#E5EBF0;--tint:rgba(46,217,195,.14);--r:18px;--light:#E8EEF5;--lite2:#A9B6C6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--light);font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.sec{padding:42px 0}
+.sec.w{background:transparent}
+h2.st{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:0 0 8px;letter-spacing:-.2px;color:#fff}
+p.sub{color:var(--lite2);margin:0 0 26px;font-size:16px}
+/* header */
+.hd{position:sticky;top:0;z-index:60;background:rgba(8,15,27,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.09)}
+.hd-in{display:flex;align-items:center;gap:22px;height:92px}
+.hd-logo img{height:68px;width:auto;display:block}
+.nav{display:flex;align-items:center;gap:20px;font-weight:600;font-size:15px;white-space:nowrap}
+.nav a{text-decoration:none;color:var(--light);opacity:.88}
+.nav a:hover{opacity:1;color:var(--acc)}
+.hd-logo{flex:none;padding:6px 0}
+.hd-sp{flex:1}
+.hd-search{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;min-width:230px}
+.hd-search input{border:0;background:transparent;outline:none;font-family:inherit;font-size:14px;width:100%;color:#fff}
+.hd-search input::placeholder{color:#8fa0b3}
+.hd-search svg{width:18px;height:18px;stroke:#8fa0b3;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 24px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:.15s}
+.btn-p{background:var(--acc);color:var(--navy);box-shadow:0 8px 20px rgba(46,217,195,.30)}
+.btn-p:hover{background:#27cbb7}
+.btn-o{background:transparent;border-color:rgba(255,255,255,.38);color:#fff}
+.btn-o:hover{border-color:var(--acc);color:var(--acc)}
+.btn-wa{background:#25D366;color:#fff}
+.burger{display:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:#fff;position:relative}
+.burger span:before,.burger span:after{content:"";position:absolute;left:0;width:20px;height:2px;background:#fff}
+.burger span:before{top:-6px}.burger span:after{top:6px}
+.mnav{display:none;border-top:1px solid rgba(255,255,255,.1);background:#0b1421;padding:10px 0 18px}
+.mnav.open{display:block}
+.mnav a{display:block;padding:11px 4px;text-decoration:none;font-weight:600;color:var(--light);border-bottom:1px solid rgba(255,255,255,.07)}
+/* hero */
+.hero{padding:44px 0 8px;background:transparent}
+.hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(46,217,195,.14);border:1px solid rgba(46,217,195,.38);border-radius:999px;padding:7px 15px;font-size:13px;font-weight:700;color:#8ff2e6}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--acc);display:block}
+.hero h1{font-size:clamp(30px,4.1vw,54px);line-height:1.16;font-weight:800;margin:16px 0 14px;letter-spacing:-.6px;color:#fff}
+.hero p.lead{font-size:17px;color:var(--lite2);margin:0 0 26px;max-width:500px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{display:grid;place-items:center}
+.hero-art .ring{width:min(430px,100%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 42%,rgba(46,217,195,.26) 0%,rgba(46,217,195,.16) 62%,rgba(46,217,195,.07) 100%);display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.07),0 24px 60px rgba(0,0,0,.45)}
+.hero-art img{width:84%}
+/* book */
+.bookcard{background:#fff;border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:30px 30px 26px;border:1px solid rgba(255,255,255,.08)}
+.bookcard h2{font-size:26px;margin:0 0 6px;font-weight:800;color:var(--navy)}
+.bookcard .ec-book-wrap>p{color:var(--mut);margin:0 0 20px}
+form.ec-book{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;align-items:start}
+form.ec-book .fld{display:flex;flex-direction:column;gap:6px}
+form.ec-book .fld-full{grid-column:1/-1}
+form.ec-book label{font-weight:700;font-size:14px;color:var(--navy)}
+form.ec-book label small{font-weight:500;color:var(--mut);font-size:12px}
+form.ec-book input,form.ec-book select,form.ec-book textarea{font-family:inherit;font-size:15px;color:var(--ink);background:#F7F9FA;border:1.5px solid #dbe3e9;border-radius:12px;padding:12px 14px;outline:none;width:100%}
+form.ec-book textarea{min-height:104px;resize:vertical}
+form.ec-book input:focus,form.ec-book select:focus,form.ec-book textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(46,217,195,.20)}
+form.ec-book .ec-bad{border-color:#e2574c;background:#fff6f5}
+.ec-err{display:none;color:#c0392b;font-size:12.5px;font-weight:600}
+.ec-bad+.ec-err{display:block}
+.fld-send{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-start}
+.ec-send{width:100%;background:var(--acc);color:var(--navy);border:0;border-radius:999px;padding:13px 30px;font-weight:800;font-family:inherit;cursor:pointer;font-size:15px}
+.ec-note{color:var(--mut);font-size:12.5px;margin:0;flex:1;min-width:220px}
+.ec-loc{align-self:flex-start;background:#fff;border:2px solid #d8e0e6;border-radius:999px;padding:10px 20px;font-weight:700;font-family:inherit;cursor:pointer;color:var(--navy)}
+.ec-loc-st{font-size:13px;color:var(--mut)}
+.ec-loc-st.ok{color:#0b6b60;font-weight:700}
+.ec-offpick{display:none!important}
+.ec-fail{display:none;grid-column:1/-1;background:#fff6f5;border:1px solid #f3c9c4;color:#a3352c;border-radius:12px;padding:12px 16px;font-size:14px}
+.ec-thanks{display:none;text-align:center;padding:12px 0 4px}
+.ec-thanks .ec-tick{width:56px;height:56px;border-radius:50%;background:var(--tint);color:#0b6b60;font-size:28px;display:grid;place-items:center;margin:0 auto 12px;font-weight:800}
+.ec-thanks h3{margin:0 0 8px;font-size:22px;color:var(--navy)}
+.ec-thanks p{color:#41525f;font-size:14.5px;margin:8px auto;max-width:420px;line-height:1.7}
+.ec-codes{display:flex;gap:14px;justify-content:center;margin:14px 0}
+.ec-codes>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 22px}
+.ec-codes span{display:block;font-size:12px;color:var(--mut)}
+.ec-codes b{font-size:18px;letter-spacing:.5px}
+.ec-codes-n{font-size:12.5px;color:var(--mut);margin:0}
+.ec-or{display:none}
+.ec-btns2{display:flex;gap:12px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+/* inside white cards: force dark text for inherited light-theme buttons */
+.bookcard .btn-o,.bookcard .ec-btn-o{background:#fff;border-color:#d8e0e6;color:var(--navy)}
+.bookcard .ec-or{display:none!important}
+.bookcard .ec-btns2{margin-top:10px}
+.bookcard .ec-wa{background:#25D366;color:#fff}
+
+/* families strip */
+.fams{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;align-items:start}
+.fam{background:#fff;border-radius:var(--r);padding:18px 10px 14px;text-align:center;text-decoration:none;box-shadow:0 6px 18px rgba(8,15,27,.05);border:1px solid var(--line);transition:.16s}
+.fam:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(8,15,27,.10);border-color:rgba(46,217,195,.55)}
+.fampic{display:block;height:104px;border-radius:14px;background:#FAF3EA;margin:0 auto 10px;overflow:hidden}
+.fampic img{width:100%;height:100%;object-fit:contain;display:block}
+.fampic.ph{background:var(--tint);display:grid;place-items:center;color:#0b6b60}
+.fampic.ph svg{width:44px;height:44px}
+.gl{width:66px;height:66px;border-radius:50%;background:var(--tint);color:#0b6b60;display:grid;place-items:center;margin:0 auto 10px}
+.gl svg{width:34px;height:34px}
+.fam b{display:block;font-size:14px;font-weight:700;line-height:1.35;color:var(--navy)}
+.fam small{display:block;color:var(--mut);font-size:12px;margin-top:4px}
+/* category */
+.cat{padding:22px 0 6px}
+.cat-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.cat-hd h2{font-size:clamp(20px,2.1vw,26px);margin:0;font-weight:800;color:#fff}
+.cat-hd a{color:#8ff2e6;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;border-bottom:2px solid rgba(46,217,195,.5);padding-bottom:2px}
+.grid4{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-content:start}
+.more{background:rgba(46,217,195,.1);border:1px dashed rgba(46,217,195,.45);border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px;text-decoration:none;color:#fff}
+.more b{font-size:16px}
+.more span{font-size:13px;color:var(--lite2)}
+.dcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 14px 16px;text-align:center;cursor:pointer;font-family:inherit;transition:.16s;display:flex;flex-direction:column;align-items:center;gap:4px}
+.dcard:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(8,15,27,.10);border-color:rgba(46,217,195,.55)}
+.dcard .dph{width:100%;aspect-ratio:1.35;border-radius:14px;background:var(--tint);display:grid;place-items:center;overflow:hidden;margin-bottom:10px}
+.dcard .dph img{width:100%;height:100%;object-fit:contain}
+.dcard b{font-size:15px;font-weight:700;color:var(--navy)}
+.pr{display:inline-block;background:var(--acc);color:var(--navy);border-radius:999px;padding:3px 12px;font-weight:800;font-size:13.5px;margin-top:4px}
+.pr.q{background:#EDF1F4;color:var(--mut);font-weight:600;font-size:13px}
+/* prices */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:6px;box-shadow:0 6px 18px rgba(8,15,27,.04)}
+.pcard b{font-size:16px;color:var(--navy)}
+.pcard .pd{color:var(--mut);font-size:13px}
+.pcard .pr{margin:6px 0 12px;font-size:15px;align-self:center}
+.pcard .pbtn{margin-top:auto;background:#fff;color:var(--navy);border:1.5px solid var(--navy);border-radius:999px;padding:10px;font-family:inherit;font-weight:700;cursor:pointer;font-size:14px}
+.pcard .pbtn:hover{background:var(--navy);color:#fff}
+.insp{background:#fff;border:1px solid var(--line);border-right:4px solid var(--acc);border-radius:14px;padding:12px 18px;font-weight:700;color:var(--navy);display:block;width:max-content;max-width:100%;margin:0 0 22px 0}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;color:var(--navy)}
+.chip:hover{border-color:var(--acc);background:var(--tint)}
+/* steps + why */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2x{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.scard,.wcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 6px 18px rgba(8,15,27,.04)}
+.scard .num{width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--navy);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.scard h3,.wcard h3{font-size:17px;margin:0 0 6px;font-weight:800;color:var(--navy)}
+.scard p,.wcard p{margin:0;color:var(--mut);font-size:14.5px}
+.wcard .gl{width:54px;height:54px;border-radius:14px;margin:0 0 12px}
+.wcard .gl svg{width:28px;height:28px}
+/* faq */
+.faq{max-width:920px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:10px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:22px;color:#12a596;font-weight:700;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--mut);font-size:15px}
+/* cta */
+.cta{background:var(--acc);border-radius:26px;padding:38px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta h2{margin:0;color:var(--navy);font-size:clamp(22px,2.6vw,32px);font-weight:800}
+.cta p{margin:6px 0 0;color:#0b5a51;font-weight:600}
+.cta .btn-p{background:var(--navy);color:#fff;box-shadow:none}
+.cta .btn-o{background:transparent;border-color:var(--navy);color:var(--navy)}
+/* footer */
+footer{background:#050b14;color:#dfe6ef;margin-top:58px;padding:52px 0 0;border-top:1px solid rgba(255,255,255,.08)}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:15px;margin:0 0 12px;font-weight:700}
+footer a{color:#b9c4d2;text-decoration:none;font-size:14px;display:block;padding:5px 0}
+footer a:hover{color:var(--acc)}
+footer .flogo img{height:64px;margin-bottom:14px;background:#fff;border-radius:12px;padding:4px 8px}
+footer p{color:#93a0b1;font-size:13.5px;margin:0 0 10px;max-width:280px}
+.cop{border-top:1px solid #1b2637;margin-top:34px;padding:18px 0;color:#7d8a9c;font-size:13px;text-align:center}
+/* floating + sticky */
+.fab{position:fixed;left:18px;bottom:20px;z-index:70;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.fab svg{width:30px;height:30px;fill:#fff}
+.mbar{display:none;position:fixed;right:0;left:0;bottom:0;z-index:65;background:#fff;border-top:1px solid var(--line);padding:8px 12px;gap:10px}
+.mbar a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.mbar .b1{background:var(--acc);color:var(--navy)}
+.mbar .b2{background:#25D366;color:#fff}
+@media(max-width:1080px){
+ .nav,.hd-search{display:none}
+ .burger{display:flex}
+ .fams{grid-template-columns:repeat(4,1fr)}
+ .grid4{grid-template-columns:repeat(3,1fr)}
+ .hero-in{grid-template-columns:1fr;gap:18px}
+ .hero-art{order:-1}
+ .hero-art .ring{width:min(320px,80%)}
+ .hero p.lead{max-width:none}
+ .grid2x{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:820px){
+ form.ec-book{grid-template-columns:1fr}
+ .pgrid{grid-template-columns:repeat(2,1fr)}
+ .grid3{grid-template-columns:1fr}
+ footer .cols{grid-template-columns:1fr 1fr}
+ .mbar{display:flex}
+ body{padding-bottom:74px}
+ .fab{bottom:84px}
+}
+@media(max-width:560px){
+ .fams{grid-template-columns:repeat(2,1fr)}
+ .grid4{grid-template-columns:repeat(2,1fr)}
+ .pgrid{grid-template-columns:1fr}
+ .sec{padding:40px 0}
+ .bookcard{padding:20px}
+ .hero{padding:24px 0 10px}
+ .cta{padding:26px 22px}
+ footer .cols{grid-template-columns:1fr}
+}
+
+.ctablock{background:linear-gradient(135deg,#0d1a2b,#0a1523);border:1px solid rgba(46,217,195,.28);border-radius:24px;padding:34px 30px;text-align:center}
+.ctablock h2{color:#fff;font-size:clamp(22px,2.6vw,32px);margin:0 0 10px}
+.ctablock p{color:var(--lite2);margin:0 auto 22px;max-width:560px;font-size:16px;line-height:1.9}
+.ctabtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ctabtn{background:var(--acc);color:#04211d;font-weight:800;padding:15px 34px;border-radius:999px;text-decoration:none;font-size:17px}
+.ctabtn2{border:1px solid rgba(255,255,255,.22);color:#fff;font-weight:700;padding:15px 28px;border-radius:999px;text-decoration:none;font-size:16px}
+body.order{background:var(--navy)}
+.ohd{background:rgba(8,15,27,.92);border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:20}
+.ohd .owrap{max-width:920px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ohd img{height:46px;width:auto;display:block}
+.ohd-tel{background:var(--acc);color:#04211d;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none;font-size:15px}
+.omain{padding:26px 0 40px}
+.omain .owrap{max-width:620px;margin:0 auto;padding:0 18px}
+.osum[hidden]{display:none!important}
+.osum{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--tint);border:1px solid rgba(46,217,195,.35);border-radius:14px;padding:12px 14px;margin:0 0 18px}
+.osum b{display:block;color:var(--navy);font-size:16px}
+.osum span{display:block;color:#4a5b6b;font-size:13px;margin-top:3px;line-height:1.7}
+.osum a{color:#0b6b60;font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap}
+.onote{color:var(--mut);font-size:14px;margin:16px 0 0;text-align:center}
+.owa{display:block;text-align:center;background:#25D366;color:#fff;font-weight:800;padding:14px;border-radius:999px;text-decoration:none;margin:12px 0 0;font-size:16px}
+.order .bookcard{box-shadow:0 18px 44px rgba(0,0,0,.4)}
+.order .bookcard h2{font-size:24px}
+@media(max-width:560px){.ctablock{padding:26px 18px}.ohd img{height:40px}.ohd-tel{padding:10px 16px;font-size:14px}}
+
+@media(max-width:768px){.fab{display:none!important}}
+@media(max-width:560px){.hd .btn.btn-p{padding:9px 13px;font-size:13px;flex:0 0 auto;white-space:nowrap;box-shadow:none;border-radius:999px}.hero .lead{font-size:15px;line-height:1.8;margin:12px 0 0}}
+
+.hd-logo img{height:46px;width:auto;max-width:220px;object-fit:contain}
+footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
+@media(max-width:560px){.hero-art{display:none}.hd-logo img{height:34px;max-width:160px}footer .flogo img{height:44px;max-width:190px}}
+
+.opick{margin:0 0 14px}.opick summary{list-style:none;cursor:pointer;background:#F1F6F8;border:1px solid #DCE6EC;border-radius:12px;padding:13px 16px;font-weight:800;color:#0d1725;font-size:15px;display:flex;align-items:center;justify-content:space-between}
+.opick summary::-webkit-details-marker{display:none}
+.opick summary span{font-weight:600;color:#5C6B7A;font-size:13px}
+.opick summary:after{content:"+";font-size:20px;color:#0b6b60;font-weight:800}
+.opick[open] summary:after{content:"−"}
+.opick .fld{margin-top:12px}
+@media(min-width:900px){.fams{grid-template-columns:repeat(3,1fr);gap:16px}.fams .fam{padding:16px}.fams .fam b{font-size:18px}}
+@media(max-width:899px){.fams{grid-template-columns:repeat(2,1fr);gap:12px}.fams .fam b{font-size:15px}}
+</style></head><body class="order"><header class="ohd"><div class="owrap">
+  <a href="../index.html" aria-label="إلكتروكير"><img src="https://electrocare-eg.github.io/preview2/electrocare-logo-white.png" alt="إلكتروكير"/></a>
+  <a class="ohd-tel" href="tel:+201555943492" dir="ltr">01555943492</a>
+</div></header>
+<main class="omain"><div class="owrap">
+  <div class="bookcard">
+    <div class="osum" id="osum" hidden><div><b id="osdev"></b><span id="osflt"></span></div><a id="oschg" href="../index.html">تغيير</a></div>
+    <h2>اطلب صيانة</h2>
+    <p style="margin:10px 0 20px;color:var(--mut)">المعاينة ٢٥٠ جنيه</p>
+    <form class="ec-book" id="orderForm" novalidate>
+  <div class="fld"><label for="oName">الاسم</label><input id="oName" name="name" type="text" autocomplete="name" required/><div class="ec-err">اكتب اسمك</div></div>
+  <div class="fld"><label for="oPhone">رقم التليفون</label><input id="oPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01XXXXXXXXX" required/><div class="ec-err">اكتب رقم تليفون صحيح</div></div>
+  <div class="fld fld-full"><label for="oAddr">القرية أو العنوان</label><input id="oAddr" name="addr" type="text" autocomplete="street-address" required/><div class="ec-err">اكتب القرية أو العنوان</div></div>
+  <details class="opick" id="opick"><summary>اختار جهازك والعطل <span>(اختياري)</span></summary>
+    <div class="fld fld-full"><label for="oDev">الجهاز</label><select id="oDev"><option value="">اختار الجهاز</option></select></div>
+    <div class="fld fld-full"><label for="oFlt">العطل</label><select id="oFlt"><option value="">مش متأكد من العطل</option></select></div>
+  </details>
+  <div class="fld fld-full"><label for="oNotes">ملاحظات <small>(اختياري)</small></label><textarea id="oNotes" name="notes" placeholder="العطل بيحصل امتى، أو أي تفاصيل تفيد الفني"></textarea></div>
+  <div style="position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);opacity:0;pointer-events:none" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"/></div>
+  <div class="fld fld-full fld-send"><button type="submit" class="ec-btn ec-send">ابعت الطلب</button></div>
+  <div class="fld fld-full"><div class="ec-fail" id="oFail" role="alert">حصلت مشكلة في الإرسال. ابعت الطلب لنا على واتساب بدل كده: <a id="oFailWa" href="#" target="_blank" rel="noopener noreferrer">ابعت على واتساب</a></div></div>
+  <div class="fld fld-full"><p class="ec-note">بياناتك بتوصل لإلكتروكير بس، وبنستخدمها عشان نتواصل معاك في موضوع الصيانة.</p></div>
+</form>
+<div class="ec-thanks" id="oThanks" role="status" tabindex="-1"><div class="ec-tick">✓</div><h3>شكرا يا فندم، طلبك وصلنا</h3><div class="ec-codes" id="oCosts" hidden><div><span>كود الطلب</span><b id="oOC">—</b></div><div><span>كود العميل</span><b id="oCC">—</b></div><p class="ec-codes-n">خلي الكودين معاك، بتعرف بيهم طلبك في أي وقت.</p></div><p>هنتصل بيك في أقرب وقت عشان نتفق على الميعاد.</p></div>
+    <a class="owa" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a>
+  </div>
+</div></main>
+<script>
+var ENDPOINT='https://script.google.com/macros/s/AKfycbx6aQuQCaB5zUWDvLP5rVV_6Bs26sAQL5fNi2sWLg8fe2occIVeFy1jv-we7duoBA_r_Q/exec';
+var S2N='{"fridge": "ثلاجة", "display-fridge": "ثلاجة عرض", "chest-freezer": "ديب فريزر", "upright-freezer": "فريزر رأسي", "minibar": "ميني بار", "water-cooler": "كولر مياه", "washer": "غسالة أوتوماتيك", "top-washer": "غسالة فوق أوتوماتيك", "twin-tub": "غسالة حوضين", "dryer": "مجفف", "cooker": "بوتاجاز", "electric-oven": "فرن كهربائي", "built-in-oven": "فرن بلت إن", "microwave": "ميكروويف", "gas-hob": "مسطح غاز", "ceramic-hob": "مسطح سيراميك", "range-hood": "شفاط مطبخ", "dishwasher": "غسالة أطباق", "electric-heater": "سخان كهرباء", "gas-heater": "سخان غاز", "vacuum": "مكنسة كهربائية", "kneader": "عجان", "food-processor": "كبة ومحضر طعام", "coffee-machine": "ماكينة قهوة", "tv": "تليفزيون", "air-cooler": "مبرد هواء"}';
+var DEVF='{"fridge": ["مش بتبرد", "الأكل بيتلج جوه التلاجة", "ريحة وحشة جواها", "بتسرب مياه", "بتكهرب", "صوتها عالي"], "display-fridge": ["مش بتبرد كفاية", "الباب مش بيقفل كويس", "تكوين تلج على الكويل", "بتسرب مياه", "صوت المروحة عالي"], "chest-freezer": ["مش بيجمّد", "تكوين تلج زيادة", "الباب مش بيقفل", "بتسرب مياه"], "upright-freezer": ["مش بيجمّد", "تكوين تلج", "الباب مش بيقفل", "بتسرب مياه"], "minibar": ["مش بيبرد", "صوته عالي", "بتسرب مياه", "الباب مش بيقفل"], "water-cooler": ["مش بيبرد", "المياه مش بتنزل", "بتسرب مياه", "السخان مش بيسخن"], "washer": ["بتسرب مياه", "بتهتز بشدة", "مش بتعصر ومش بتصرف", "مش بتكمل البرنامج", "مش بتنظف كويس", "المياه مش بتدخل"], "top-washer": ["بتسرب مياه", "صوت عالي وقت الصرف", "صوت عالي وقت العصر", "مش بتعصر ومش بتلف", "مش بتكمل البرنامج"], "twin-tub": ["الحوض مش بيلف", "بتسرب مياه", "الصرف ضعيف", "صوتها عالي", "الحلة بتخبط"], "dryer": ["مش بينشف", "مش بيسخن", "بتسرب مياه", "صوته عالي", "بيفصل بسرعة"], "cooker": ["العيون مش بتولّع", "اللهب ضعيف", "فرن البوتاجاز مش بيسخن", "الشواية مش شغالة", "تسريب غاز"], "electric-oven": ["مش بيسخن", "الحرارة مش مضبوطة", "المروحة مش شغالة", "بيفصل بسرعة"], "built-in-oven": ["مش بيسخن", "الولاعة مش بتشتغل", "المروحة مش شغالة", "الباب مش بيقفل", "الحرارة مش مضبوطة"], "microwave": ["مش بيسخن", "الطبق مش بيلف", "الباب مش بيقفل", "بيفصل بعد ثواني", "شرارة جوه"], "gas-hob": ["عيون مش بتولّع", "اللهب ضعيف", "تسريب غاز", "الشرارة مش بتشتغل"], "ceramic-hob": ["عيون مش بتسخن", "سخونة غير متساوية", "اللمس مش بيستجيب", "بيفصل لوحده"], "range-hood": ["مش بيسحب البخار", "صوته عالي", "اللمبة مش شغالة", "المروحة مش بتلف"], "dishwasher": ["مش بتنضف كويس", "مش بتصرف مياه", "بتسرب مياه", "مش بتسخن المياه", "مش بتكمل البرنامج"], "electric-heater": ["مش بيسخن", "تسريب مياه", "بيكهرب", "الترموستات مش بيفصل"], "gas-heater": ["مش بيسخن", "الولاعة مش بتشتغل", "تسريب غاز", "تسريب مياه", "بيفصل فجأة"], "vacuum": ["مش بتشفط", "صوتها عالي", "الكابل مش بيتسحب", "بتسخن وبتفصل"], "kneader": ["الوعاء مش بيلف", "الخلاط مش بيلف", "صوته عالي", "بيسخن", "السرعات مش بتتغير"], "food-processor": ["السكينة مش بتلف", "بيسخن وبيفصل", "صوته عالي", "الوعاء مش بيثبت"], "coffee-machine": ["القهوة مش بتنزل", "المياه مش بتسخن", "بتسرب مياه", "البخار ضعيف"], "tv": ["الشاشة مش بتفتح", "صوت من غير صورة", "صورة من غير صوت", "الشاشة بترعش", "مش بيوصل بالواي فاي"], "air-cooler": ["مش بيبرد", "المروحة مش بتلف", "بتسرب مياه", "صوته عالي", "ريحة كريهة من المروحة"]}';
+var DEV={{'name':'','faults':[]}};var dev='',flts=[];
+try{var q=new URLSearchParams(location.search);dev=(q.get('device')||'').trim();var fq=(q.get('faults')||'').trim();if(fq)flts=fq.split('|').filter(Boolean).slice(0,8);}catch(e){}
+var devName=S2N[dev]||'';
+var os=document.getElementById('osum');
+if(devName){os.hidden=false;os.removeAttribute('hidden');document.getElementById('osdev').textContent=devName;document.getElementById('osflt').textContent=flts.length?flts.join('، '):'من غير أعطال محددة';document.getElementById('oschg').href='../'+dev+'.html';}
+else if(dev){document.getElementById('osdev').textContent=dev;}
+var oDev=document.getElementById('oDev'),oFlt=document.getElementById('oFlt');
+if(oDev){Object.keys(S2N).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=S2N[k];oDev.appendChild(o);});
+ oDev.addEventListener('change',function(){var k=oDev.value;oFlt.innerHTML='';var o=document.createElement('option');o.value='';o.textContent='مش متأكد من العطل';oFlt.appendChild(o);
+  (DEVF[k]||[]).forEach(function(f){var x=document.createElement('option');x.value=f;x.textContent=f;oFlt.appendChild(x);});});
+ if(dev){oDev.value=dev;oDev.dispatchEvent(new Event('change'));if(flts.length){oFlt.value=flts[0];}}}
+var fm=document.getElementById('orderForm'),sb=fm.querySelector('.ec-send');
+function ar(n){return n.replace(/[٠-٩]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-1584)})}
+function bad(el,b){el.classList.toggle('ec-bad',b);return b}
+fm.addEventListener('submit',function(e){
+ e.preventDefault();
+ if(oDev&&oDev.value){dev=oDev.value;devName=S2N[dev]||dev;}
+ if(oFlt&&oFlt.value){flts=[oFlt.value];}
+ var n=fm.elements.name.value.trim(),ph=ar(fm.elements.phone.value).replace(/[\s\-]/g,''),ad=fm.elements.addr.value.trim(),nt=fm.elements.notes.value.trim();
+ var okPh=/^(\+?20|0)?1[0125]\d{8}$/.test(ph)||/^0\d{8,10}$/.test(ph);
+ if(bad(fm.elements.name,!n)|bad(fm.elements.phone,!okPh)|bad(fm.elements.addr,!ad)){var f=fm.querySelector('.ec-bad');f.scrollIntoView({block:'center'});f.focus();return}
+ var prob=[];if(flts.length)prob.push('الأعطال: '+flts.join('، '));if(nt)prob.push('ملاحظات: '+nt);if(!prob.length)prob.push('من غير تفاصيل');
+ var rec={name:n,phone:ph,address:ad,appliance:devName||'غير محدد',problem:prob.join(' | '),time:'في أقرب وقت',location:'',website:fm.elements.website.value,src:'order',source:'',ref:dev,device:dev,faults:flts.join('|'),sent_at:new Date().toISOString()};
+ if(fm.elements.website.value){fm.style.display='none';document.getElementById('oThanks').style.display='block';return}
+ sb.disabled=true;sb.textContent='بنبعت طلبك...';var failed=document.getElementById('oFail');failed.style.display='none';
+ function fail(){sb.disabled=false;sb.textContent='ابعت الطلب';
+  var m=['طلب صيانة','الاسم: '+n,'التليفون: '+ph,'العنوان: '+ad];if(devName)m.push('الجهاز: '+devName);if(flts.length)m.push('الأعطال: '+flts.join('، '));if(nt)m.push('ملاحظات: '+nt);
+  document.getElementById('oFailWa').href='https://wa.me/201095625658?text='+encodeURIComponent(m.join('\n'));failed.style.display='block'}
+ if(!ENDPOINT){fail();return}
+ fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var raw=String(t==null?'':raw===undefined?'':t);var s=raw.trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
+  var o=jj.order_code||(s.match(/EC-\d{4}-\d{4}/)||[''])[0],c=jj.customer_code||(s.match(/\bC-\d{4}\b/)||[''])[0];
+  fm.style.display='none';var t2=document.getElementById('oThanks');t2.style.display='block';
+  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}
+  t2.scrollIntoView({block:'center'});}).catch(function(){fail()});
+});
+</script></body></html>
