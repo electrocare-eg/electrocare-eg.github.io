@@ -1,0 +1,18 @@
+{
+ "name": "إلكتروكير — صيانة أجهزة منزلية",
+ "short_name": "إلكتروكير",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#080F1B",
+ "theme_color": "#080F1B",
+ "icons": [
+  {
+   "src": "electrocare-logo-white.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
