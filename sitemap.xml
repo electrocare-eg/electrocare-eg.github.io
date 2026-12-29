@@ -8,6 +8,11 @@
   <url><loc>https://electrocare-eg.github.io/family-laundry.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://electrocare-eg.github.io/family-screens.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://electrocare-eg.github.io/family-small.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://electrocare-eg.github.io/air-cooler-bad-smell.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/air-cooler-fan-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/air-cooler-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/air-cooler-not-cooling.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/air-cooler-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/air-cooler.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/built-in-oven-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/built-in-oven-fan-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -25,6 +30,10 @@
   <url><loc>https://electrocare-eg.github.io/chest-freezer-not-freezing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/chest-freezer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/chest-freezer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/coffee-machine-no-coffee-flow.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/coffee-machine-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/coffee-machine-water-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/coffee-machine-weak-steam.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/coffee-machine.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/cooker-burners-not-lighting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/cooker-gas-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -60,6 +69,10 @@
   <url><loc>https://electrocare-eg.github.io/electric-oven-not-heating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/electric-oven-uneven-heat.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/electric-oven.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/food-processor-blade-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/food-processor-bowl-not-locking.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/food-processor-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/food-processor-overheating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/food-processor.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/fridge-bad-smell.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/fridge-electric-shock.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -79,6 +92,11 @@
   <url><loc>https://electrocare-eg.github.io/gas-hob-igniter-not-working.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/gas-hob-weak-flame.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/gas-hob.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/kneader-blender-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/kneader-bowl-not-turning.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/kneader-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/kneader-overheating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/kneader-speeds-not-changing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/kneader.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/microwave-cuts-out.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/microwave-door-not-closing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -102,6 +120,11 @@
   <url><loc>https://electrocare-eg.github.io/top-washer-program-stops.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/top-washer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/top-washer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/tv-no-picture.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/tv-picture-no-sound.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/tv-screen-flicker.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/tv-sound-no-picture.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/tv-wifi-not-connecting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/tv.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/twin-tub-drum-banging.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/twin-tub-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -114,6 +137,10 @@
   <url><loc>https://electrocare-eg.github.io/upright-freezer-not-freezing.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/upright-freezer-water-leak.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/upright-freezer.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/vacuum-cord-not-retracting.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/vacuum-loud-noise.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/vacuum-no-suction.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://electrocare-eg.github.io/vacuum-overheating.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/vacuum.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/washer-heavy-vibration.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://electrocare-eg.github.io/washer-no-water-intake.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
