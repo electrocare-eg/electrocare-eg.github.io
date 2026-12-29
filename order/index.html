@@ -283,6 +283,7 @@ if(oDev){Object.keys(S2N).forEach(function(k){var o=document.createElement('opti
 var fm=document.getElementById('orderForm'),sb=fm.querySelector('.ec-send');
 function ar(n){return n.replace(/[٠-٩]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-1584)})}
 function bad(el,b){el.classList.toggle('ec-bad',b);return b}
+['name','phone','addr'].forEach(function(k){var el=fm.elements[k];if(!el)return;var clr=function(){el.classList.remove('ec-bad')};el.addEventListener('input',clr);el.addEventListener('change',clr)});
 fm.addEventListener('submit',function(e){
  e.preventDefault();
  if(oDev&&oDev.value){dev=oDev.value;devName=S2N[dev]||dev;}
