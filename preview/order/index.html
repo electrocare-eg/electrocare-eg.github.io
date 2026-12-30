@@ -272,7 +272,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
 </form>
 <div class="ec-thanks" id="oThanks" role="status" tabindex="-1"><div class="ec-tick">✓</div><h3>شكرا يا فندم، طلبك وصلنا</h3><div class="ec-codes" id="oCosts" hidden><div><span>كود الطلب</span><b id="oOC">—</b></div><div><span>كود العميل</span><b id="oCC">—</b></div><p class="ec-codes-n">خلي الكودين معاك، بتعرف بيهم طلبك في أي وقت.</p></div><p>هنتصل بيك في أقرب وقت عشان نتفق على الميعاد.</p></div>
     <a class="owa" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a>
-    <button type="button" class="ec-sms" id="oSms" hidden>استلم الكودين على موبايلي</button>
+    <a class="ec-sms" id="oSms" role="button" hidden>استلم الكودين على موبايلي</a>
   </div>
 </div></main>
 <script>
@@ -305,14 +305,11 @@ function pvDone(){
  var pvn=document.getElementById('pvCodesNote');
  if(!pvn){pvn=document.createElement('p');pvn.id='pvCodesNote';pvn.style.cssText='color:#B42318;font-weight:800;margin:8px 0 0;font-size:13px';pvn.textContent='أكواد تجربة — الطلب ده ما اتسجلش ولا اتبعت.';bc.appendChild(pvn);}
  var se=document.getElementById('oSms');
- if(se){ se.hidden=false; se.removeAttribute('hidden');
-  se.onclick=function(ev){ try{ ev.preventDefault();
-   var num=String(ph||'').replace(/[^\d+]/g,''); if(!num)return;
-   var body='إلكتروكير: تم استلام طلبك. كود الطلب '+o+' — كود العميل '+c;
-   var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-   window.location.href='sms:'+num+(ios?'&':'?')+'body='+encodeURIComponent(body);
-  }catch(e){} };
- }
+ if(se){ var phv=String((fm.elements.phone&&fm.elements.phone.value)||'').replace(/[^\d+]/g,'');
+  if(phv){ var sbody='إلكتروكير: تم استلام طلبك. كود الطلب '+o+' — كود العميل '+c;
+   var sIos=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+   se.setAttribute('href','sms:'+phv+(sIos?'&':'?')+'body='+encodeURIComponent(sbody));
+   se.hidden=false; se.removeAttribute('hidden'); } }
  try{t2.scrollIntoView({block:'center'});}catch(e){}
 }
 
@@ -339,7 +336,7 @@ fm.addEventListener('submit',function(e){
  fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',signal:AC?AC.signal:undefined,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){clearTimeout(TO);if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var s=String(t==null?'':t).trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
   var o=jj.order_code||(s.match(/EC-\d{4}-\d{4}/)||[''])[0],c=jj.customer_code||(s.match(/\bC-\d{4}\b/)||[''])[0];
   fm.style.display='none';var t2=document.getElementById('oThanks');t2.style.display='block';
-  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';var se=document.getElementById('oSms');if(se){se.hidden=false;se.removeAttribute('hidden'); se.onclick=function(ev){try{ev.preventDefault();  var num=String(ph||'').replace(/[^\d+]/g,'');  if(!num)return;  var body='إلكتروكير: تم استلام طلبك. كود الطلب '+(o||'')+' — كود العميل '+(c||'');  var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);  window.location.href='sms:'+num+(ios?'&':'?')+'body='+encodeURIComponent(body); }catch(e){}};}}else{var bc2=document.getElementById('oCosts');if(bc2){bc2.style.display='none';bc2.setAttribute('hidden','');}}
+  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';var se=document.getElementById('oSms');if(se){var phv=String((fm.elements.phone&&fm.elements.phone.value)||ph||'').replace(/[^\d+]/g,'');if(phv){var sbody='إلكتروكير: تم استلام طلبك. كود الطلب '+(o||'')+' — كود العميل '+(c||'');var sIos=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);se.setAttribute('href','sms:'+phv+(sIos?'&':'?')+'body='+encodeURIComponent(sbody));se.hidden=false;se.removeAttribute('hidden');}}}else{var bc2=document.getElementById('oCosts');if(bc2){bc2.style.display='none';bc2.setAttribute('hidden','');}}
   t2.scrollIntoView({block:'center'});}).catch(function(){clearTimeout(TO);fail()});
 });
 </script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "إلكتروكير", "description": "صيانة أجهزة منزلية في محافظة بني سويف. فني يوصلك البيت، التكلفة بتتقال قبل الشغل.", "url": "https://electrocare-eg.github.io/", "telephone": "+201555943492", "areaServed": {"@type": "Place", "name": "محافظة بني سويف"}, "address": {"@type": "PostalAddress", "addressRegion": "بني سويف", "addressCountry": "EG"}, "priceRange": "المعاينة 250 جنيه"}</script><div class="pwa" id="pwaBar"><p>ثبّت إلكتروكير على موبايلك — بيفتح زي التطبيق وبيوصلك أسرع.</p><button class="yes" id="pwaYes">ثبّت</button><button class="no" id="pwaNo">لأ</button></div>
