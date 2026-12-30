@@ -76,7 +76,7 @@ form.ec-book .ec-bad{border-color:#e2574c;background:#fff6f5}
 .ec-thanks h3{margin:0 0 8px;font-size:22px;color:var(--navy)}
 .ec-thanks p{color:#41525f;font-size:14.5px;margin:8px auto;max-width:420px;line-height:1.7}
 .ec-codes{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:14px 0}.ec-codes[hidden]{display:none}.ec-codes b{white-space:nowrap}.ec-codes-n{flex:1 1 100%;text-align:center}
-.ec-sms{display:block;text-align:center;margin:12px auto 0;padding:12px 20px;border-radius:999px;border:1px solid #D8E0E6;background:#fff;color:#0B1B2B;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+.ec-sms{display:block;width:100%;box-sizing:border-box;text-align:center;margin:12px auto 0;padding:12px 20px;border-radius:999px;border:1px solid #D8E0E6;background:#fff;color:#0B1B2B;font-family:inherit;font-weight:700;font-size:14px;line-height:1.4;text-decoration:none;cursor:pointer;-webkit-appearance:none;appearance:none}
 .ec-sms[hidden]{display:none}
 .ec-sms:active{background:#F2F6F9}
 .ec-codes>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 22px}
@@ -272,7 +272,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
 </form>
 <div class="ec-thanks" id="oThanks" role="status" tabindex="-1"><div class="ec-tick">✓</div><h3>شكرا يا فندم، طلبك وصلنا</h3><div class="ec-codes" id="oCosts" hidden><div><span>كود الطلب</span><b id="oOC">—</b></div><div><span>كود العميل</span><b id="oCC">—</b></div><p class="ec-codes-n">خلي الكودين معاك، بتعرف بيهم طلبك في أي وقت.</p></div><p>هنتصل بيك في أقرب وقت عشان نتفق على الميعاد.</p></div>
     <a class="owa" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a>
-    <a class="ec-sms" id="oSms" href="#" hidden>استلم الكودين على موبايلي</a>
+    <button type="button" class="ec-sms" id="oSms" hidden>استلم الكودين على موبايلي</button>
   </div>
 </div></main>
 <script>
