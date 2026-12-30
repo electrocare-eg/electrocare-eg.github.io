@@ -255,10 +255,10 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
   <div class="fld"><label for="oName">الاسم</label><input id="oName" name="name" type="text" autocomplete="name" required/><div class="ec-err">اكتب اسمك</div></div>
   <div class="fld"><label for="oPhone">رقم التليفون</label><input id="oPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01XXXXXXXXX" required/><div class="ec-err">اكتب رقم تليفون صحيح</div></div>
   <div class="fld"><label for="oCity">المدينة أو المركز</label><select id="oCity" name="city" required><option value="">اختار المدينة أو المركز</option><option>بني سويف</option><option>الواسطى</option><option>ناصر</option><option>إهناسيا</option><option>ببا</option><option>سمسطا</option><option>الفشن</option></select><div class="ec-err">اختار المدينة أو المركز</div></div>
-  <div class="fld"><label for="oVillage">القرية أو الحي</label><input id="oVillage" name="village" type="text" required/><div class="ec-err">اكتب القرية أو الحي</div></div>
+  <div class="fld"><label for="oVillage">القرية أو الحي</label><input id="oVillage" name="village" type="text"/></div>
   <div class="fld"><label for="oAddr">العنوان التفصيلي</label><input id="oAddr" name="addr" type="text" autocomplete="street-address" placeholder="اسم الشارع، رقم العمارة، علامة مميزة" required/><div class="ec-err">اكتب العنوان التفصيلي</div></div>
-  <details class="opick" id="opick"><summary>اختار جهازك والعطل <span>(اختياري)</span></summary>
-    <div class="fld fld-full"><label for="oDev">الجهاز</label><select id="oDev"><option value="">اختار الجهاز</option></select></div>
+  <details class="opick" id="opick"><summary>اختار جهازك والعطل</summary>
+    <div class="fld fld-full"><label for="oDev">الجهاز</label><select id="oDev"><option value="">اختار الجهاز</option></select><div class="ec-err">اختار الجهاز الأول</div></div>
     <div class="fld fld-full"><label for="oFlt">العطل</label><select id="oFlt"><option value="">مش متأكد من العطل</option></select></div>
   </details>
   <div class="fld fld-full"><label for="oNotes">ملاحظات <small>(اختياري)</small></label><textarea id="oNotes" name="notes" placeholder="العطل بيحصل امتى، أو أي تفاصيل تفيد الفني"></textarea></div>
@@ -268,7 +268,7 @@ footer .flogo img{height:54px;width:auto;max-width:240px;object-fit:contain}
   <div class="fld fld-full"><p class="ec-note">بياناتك بتوصل لإلكتروكير بس، وبنستخدمها عشان نتواصل معاك في موضوع الصيانة.</p></div>
 </form>
 <div class="ec-thanks" id="oThanks" role="status" tabindex="-1"><div class="ec-tick">✓</div><h3>شكرا يا فندم، طلبك وصلنا</h3><div class="ec-codes" id="oCosts" hidden><div><span>كود الطلب</span><b id="oOC">—</b></div><div><span>كود العميل</span><b id="oCC">—</b></div><p class="ec-codes-n">خلي الكودين معاك، بتعرف بيهم طلبك في أي وقت.</p></div><p>هنتصل بيك في أقرب وقت عشان نتفق على الميعاد.</p></div>
-    <a class="owa" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a>
+    <a class="owa" id="oWaCodes" href="https://wa.me/201095625658" target="_blank" rel="noopener noreferrer">واتساب</a>
   </div>
 </div></main>
 <script>
@@ -298,7 +298,7 @@ fm.addEventListener('submit',function(e){
  var n=fm.elements.name.value.trim(),ph=ar(fm.elements.phone.value).replace(/[\s\-]/g,''),ad=fm.elements.addr.value.trim(),nt=fm.elements.notes.value.trim();
  var ct=(fm.elements.city.value||'').trim(),vl=(fm.elements.village.value||'').trim();
  var okPh=/^(\+?20|0)?1[0125]\d{8}$/.test(ph)||/^0\d{8,10}$/.test(ph);
- if(bad(fm.elements.name,!n)|bad(fm.elements.phone,!okPh)|bad(fm.elements.city,!ct)|bad(fm.elements.village,!vl)|bad(fm.elements.addr,!ad)){var f=fm.querySelector('.ec-bad');f.scrollIntoView({block:'center'});f.focus();return}
+ var dv=(oDev&&oDev.value)||'';if(bad(fm.elements.name,!n)|bad(fm.elements.phone,!okPh)|bad(fm.elements.city,!ct)|bad(fm.elements.addr,!ad)|bad(oDev,!dv)){if(oDev&&!dv){var op=document.getElementById('opick');if(op)op.open=true;}var f=fm.querySelector('.ec-bad');f.scrollIntoView({block:'center'});f.focus();return}
  var prob=[];if(flts.length)prob.push('الأعطال: '+flts.join('، '));if(nt)prob.push('ملاحظات: '+nt);if(!prob.length)prob.push('من غير تفاصيل');
  function qp_(k){try{var v=new URLSearchParams(location.search).get(k)||'';return v.replace(/[^A-Za-z0-9_\-]/g,'').slice(0,40)}catch(e){return ''}}
  var rec={name:n,phone:ph,address:ad,appliance:devName||'غير محدد',problem:prob.join(' | '),time:'في أقرب وقت',location:'',website:fm.elements.website.value,src:qp_('src')||'order',source:qp_('source'),ref:qp_('ref'),city:ct,village:vl,device:dev,faults:flts.join('|'),sent_at:new Date().toISOString()};
@@ -313,7 +313,7 @@ fm.addEventListener('submit',function(e){
  fetch(ENDPOINT,{method:'POST',mode:'cors',cache:'no-store',signal:AC?AC.signal:undefined,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(rec)}).then(function(r){clearTimeout(TO);if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(function(t){var s=String(t==null?'':t).trim();var good=true;if(s.charAt(0)==='<')good=false;else{try{var j=JSON.parse(s);if(j&&(j.ok===false||j.error))good=false;}catch(x){}}if(!good)throw new Error('unconfirmed');var jj={};try{jj=JSON.parse(s)||{}}catch(x){jj={}}
   var o=jj.order_code||(s.match(/EC-\d{4}-\d{4}/)||[''])[0],c=jj.customer_code||(s.match(/\bC-\d{4}\b/)||[''])[0];
   fm.style.display='none';var t2=document.getElementById('oThanks');t2.style.display='block';
-  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';}else{var bc2=document.getElementById('oCosts');if(bc2){bc2.style.display='none';bc2.setAttribute('hidden','');}}
+  if(o||c){document.getElementById('oOC').textContent=o||'—';document.getElementById('oCC').textContent=c||'—';var bc=document.getElementById('oCosts');bc.hidden=false;bc.removeAttribute('hidden');bc.style.display='flex';var se=document.getElementById('oWaCodes');if(se){var sbody='مساء الخير، أنا طلبت صيانة من إلكتروكير.\nكود الطلب: '+(o||'')+'\nكود العميل: '+(c||'')+'\nببعتلكم الكودين عشان أقدر أتابع الطلب من هنا.';se.textContent='متابعة الطلب على واتساب';se.setAttribute('href','https://wa.me/201095625658?text='+encodeURIComponent(sbody));}}else{var bc2=document.getElementById('oCosts');if(bc2){bc2.style.display='none';bc2.setAttribute('hidden','');}}
   t2.scrollIntoView({block:'center'});}).catch(function(){clearTimeout(TO);fail()});
 });
 </script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "إلكتروكير", "description": "صيانة أجهزة منزلية في محافظة بني سويف. فني يوصلك البيت، التكلفة بتتقال قبل الشغل.", "url": "https://electrocare-eg.github.io/", "telephone": "+201555943492", "areaServed": {"@type": "Place", "name": "محافظة بني سويف"}, "address": {"@type": "PostalAddress", "addressRegion": "بني سويف", "addressCountry": "EG"}, "priceRange": "المعاينة 250 جنيه"}</script><div class="pwa" id="pwaBar"><p>ثبّت إلكتروكير على موبايلك — بيفتح زي التطبيق وبيوصلك أسرع.</p><button class="yes" id="pwaYes">ثبّت</button><button class="no" id="pwaNo">لأ</button></div>
