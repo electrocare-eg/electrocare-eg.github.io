@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520" role="img" aria-label="قلاية هوائية">
-<rect width="520" height="520" rx="36" fill="#E1FAF7"/>
-<text x="260" y="268" text-anchor="middle" font-family="Cairo, 'Segoe UI', sans-serif" font-size="58" font-weight="800" fill="#080F1B">قلاية هوائية</text>
-<rect x="200" y="300" width="120" height="8" rx="4" fill="#2ED9C3"/>
-<text x="260" y="356" text-anchor="middle" font-family="Cairo, 'Segoe UI', sans-serif" font-size="26" font-weight="600" fill="#6B7A8C">إلكتروكير</text>
+  <g fill="none" stroke="#080F1B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="196" y="150" width="128" height="58" rx="29" fill="#FFFFFF"/>
+    <rect x="118" y="206" width="284" height="218" rx="56" fill="#FFFFFF"/>
+    <circle cx="260" cy="272" r="16" fill="#2ED9C3" stroke="none"/>
+    <path d="M118 344 h284" stroke="#BEC8D2" stroke-width="12"/>
+    <path d="M178 384 h164" stroke="#2ED9C3" stroke-width="13"/>
+    <path d="M204 412 v-16 M252 412 v-16 M300 412 v-16 M348 412 v-16" stroke="#2ED9C3" stroke-width="11"/>
+  </g>
 </svg>
